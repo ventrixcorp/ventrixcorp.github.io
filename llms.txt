@@ -9,6 +9,7 @@
 - [AI SEO · AI 검색 최적화(GEO·AEO)](https://ventrix.kr/services/ai-seo/): 구글 SEO 기반 위에 질문 답변 자산, 구조화 데이터, llms.txt, 외부 근거를 갖춰 ChatGPT·Gemini·구글 AI 모드 답변 인용 확보. 매장 주변 지점별 AI 답변 실측 보고
 - [GEO 컨설팅](https://ventrix.kr/services/geo-consulting/): AI 인용 진단 보고서, 질문 맵, 근거 자산 설계·실행, 월간 인용 실측 보고까지 4가지 산출물로 진행하는 GEO 컨설팅. SEO와 GEO의 차이, 업체를 고를 때 확인할 다섯 가지
 - [병원 마케팅](https://ventrix.kr/services/hospital-marketing/): 피부과·성형외과·치과·의원의 구글 지도, 검색, AI 답변 관리. 원장님 고민 6가지별 답과 실측(피부과 구글 검색 클릭 5배, Gemini 중국어 질문 노출 지점 92%, 프로필 조회 전년 동월 대비 +349.8%), 의료광고 기준 문구 원칙, 진료과별 검색어
+- [병원 유튜브 제작](https://ventrix.kr/services/hospital-youtube/): 병의원 유튜브 기획, 4K 촬영, 편집, 의료법 3단계 검수(대본 금지어 필터링, 주의사항 자막, 원장님 최종 승인), 채널 운영 대행. 월 1회 2~3시간 촬영으로 롱폼 4편과 쇼츠 12편, 정보성 쇼츠·시술 심층 가이드·원장님 토크 3대 포맷, 진료과목별 영상 방향, 같은 영상을 구글 비즈니스 프로필·웹사이트·유튜브 검색에 함께 게시
 - [대전 마케팅 회사](https://ventrix.kr/services/daejeon-marketing/): 대전 서구 월평북로 사무실, 대전과 전국 가게·병원의 구글 지도 상위노출, 웹사이트 SEO, AI 답변 최적화, 대전 병원 마케팅
 - [구글 지도 등록 대행](https://ventrix.kr/services/google-business-profile/): 구글 비즈니스 프로필 신규 등록, 소유권 주장, 다른 계정에 묶인 소유권 요청, 영상 인증과 재인증 대행. 매장 상황별 경로표, 치과 영상 인증 사례(제출 다음 날 소유권 연결), 영상 인증 촬영 동선, 인증 뒤 첫 정비
 
