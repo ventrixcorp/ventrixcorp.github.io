@@ -1,0 +1,32 @@
+# VENTRIX - robots.txt
+# 전체 허용 + AI 크롤러 명시 허용 (검색·학습·AI답변·실시간 fetch 전부 개방)
+User-agent: *
+Allow: /
+
+# Google
+User-agent: Google-Extended
+Allow: /
+
+# OpenAI (openai.com 공식 문서 기준)
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+
+# Anthropic (공식 크롤러 3종)
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: Claude-User
+Allow: /
+
+# Perplexity (docs.perplexity.ai 기준)
+User-agent: PerplexityBot
+Allow: /
+User-agent: Perplexity-User
+Allow: /
+
+Sitemap: https://ventrix.kr/sitemap.xml

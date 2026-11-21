@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>빙 웹마스터도구 등록 방법과 사용법 (2026) | 서치콘솔 가져오기·IndexNow·AI 인용 보고서 - 벤트릭스</title>
+<meta name="description" content="빙 웹마스터도구 등록 방법과 사용법을 실제 관리 화면 15장으로 정리했습니다. 서치콘솔 가져오기 한 번으로 끝나는 등록법, 사이트맵과 IndexNow로 새 글 알리기, URL 검사, 검색 성과 보고서, 코파일럿 인용을 보여 주는 2026년 AI 성과 보고서까지 담았습니다.">
+<meta name="theme-color" content="#0d1b33">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="벤트릭스">
+<meta property="og:title" content="빙 웹마스터도구 등록 방법과 사용법 | 서치콘솔 가져오기·IndexNow·AI 인용 보고서 (2026)">
+<meta property="og:description" content="홈페이지가 빙 검색과 코파일럿 AI 답변에서 어떻게 보이는지 확인하는 법. 실제 빙 웹마스터도구 화면 15장과 마이크로소프트 공식 문서로 정리한 메뉴별 사용법.">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://ventrix.kr/guide/bing-webmaster-tools/">
+<meta property="og:image" content="https://ventrix.kr/guide/bing-webmaster-tools/%EB%B2%A4%ED%8A%B8%EB%A6%AD%EC%8A%A4-%EB%8C%80%EC%A0%84-%EB%B9%99%EC%9B%B9%EB%A7%88%EC%8A%A4%ED%84%B0-%EC%9B%94%EA%B0%84%EC%A0%90%EA%B2%805%EA%B0%80%EC%A7%80.jpg">
+<meta property="article:published_time" content="2026-10-17">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://ventrix.kr/guide/bing-webmaster-tools/">
+<link rel="icon" href="/assets/favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-48.png?v=2" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2">
+<link rel="stylesheet" href="/assets/site.css?v=20260924p">
+<link rel="preload" href="/assets/fonts/fonts.css?v=20260725b" as="style">
+<link rel="stylesheet" href="/assets/fonts/fonts.css?v=20260725b" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="/assets/fonts/fonts.css?v=20260725b"></noscript>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Article", "@id": "https://ventrix.kr/guide/bing-webmaster-tools/#article", "headline": "빙 웹마스터도구 등록 방법과 사용법, 서치콘솔 가져오기부터 AI 인용 보고서까지", "description": "빙 웹마스터도구의 사이트 등록과 소유권 확인, 사이트맵과 URL 제출, IndexNow, URL 검사와 사이트 탐색기, 검색 성과 보고서, 코파일럿 인용을 보여 주는 AI 성과 보고서, 사이트 스캔과 키워드 조사를 실제 관리 화면으로 정리한 가이드.", "inLanguage": "ko", "datePublished": "2026-10-17", "dateModified": "2026-11-15", "author": {"@type": "Person", "name": "이규엽", "jobTitle": "대표", "worksFor": {"@id": "https://ventrix.kr/#organization"}}, "publisher": {"@id": "https://ventrix.kr/#organization"}, "image": ["https://ventrix.kr/guide/bing-webmaster-tools/%EB%B2%A4%ED%8A%B8%EB%A6%AD%EC%8A%A4-%EB%8C%80%EC%A0%84-%EB%B9%99%EC%9B%B9%EB%A7%88%EC%8A%A4%ED%84%B0-%EC%9B%94%EA%B0%84%EC%A0%90%EA%B2%805%EA%B0%80%EC%A7%80.jpg", "https://ventrix.kr/guide/bing-webmaster-tools/%EB%B2%A4%ED%8A%B8%EB%A6%AD%EC%8A%A4-%EB%8C%80%EC%A0%84-%EB%B9%99%EC%9B%B9%EB%A7%88%EC%8A%A4%ED%84%B0-%EB%93%B1%EB%A1%9D3%EB%8B%A8%EA%B3%84.jpg", "https://ventrix.kr/guide/bing-webmaster-tools/%EB%B2%A4%ED%8A%B8%EB%A6%AD%EC%8A%A4-%EB%8C%80%EC%A0%84-%EB%B9%99%EC%9B%B9%EB%A7%88%EC%8A%A4%ED%84%B0-%EC%82%AC%EC%9D%B4%ED%8A%B8%EC%B6%94%EA%B0%80-%EB%91%90%EB%B0%A9%EB%B2%95.jpg", "https://ventrix.kr/guide/bing-webmaster-tools/%EB%B2%A4%ED%8A%B8%EB%A6%AD%EC%8A%A4-%EB%8C%80%EC%A0%84-%EB%B9%99%EC%9B%B9%EB%A7%88%EC%8A%A4%ED%84%B0-%ED%99%88-%EC%B6%94%EC%B2%9C%ED%95%AD%EB%AA%A9.jpg", "https://ventrix.kr/guide/bing-webmaster-tools/%EB%B2%A4%ED%8A%B8%EB%A6%AD%EC%8A%A4-%EB%8C%80%EC%A0%84-%EB%B9%99%EC%9B%B9%EB%A7%88%EC%8A%A4%ED%84%B0-%EC%82%AC%EC%9D%B4%ED%8A%B8%EB%A7%B5-%EC%84%B1%EA%B3%B5.jpg", "https://ventrix.kr/guide/bing-webmaster-tools/%EB%B2%A4%ED%8A%B8%EB%A6%AD%EC%8A%A4-%EB%8C%80%EC%A0%84-%EB%B9%99%EC%9B%B9%EB%A7%88%EC%8A%A4%ED%84%B0-URL%EC%A0%9C%EC%B6%9C-%ED%95%98%EB%A3%A8%ED%95%9C%EB%8F%84.jpg", "https://ventrix.kr/guide/bing-webmaster-tools/%EB%B2%A4%ED%8A%B8%EB%A6%AD%EC%8A%A4-%EB%8C%80%EC%A0%84-%EB%B9%99%EC%9B%B9%EB%A7%88%EC%8A%A4%ED%84%B0-URL%EA%B2%80%EC%82%AC-%EC%83%89%EC%9D%B8%EB%90%A8.jpg", "https://ventrix.kr/guide/bing-webmaster-tools/%EB%B2%A4%ED%8A%B8%EB%A6%AD%EC%8A%A4-%EB%8C%80%EC%A0%84-%EB%B9%99%EC%9B%B9%EB%A7%88%EC%8A%A4%ED%84%B0-%EC%82%AC%EC%9D%B4%ED%8A%B8%ED%83%90%EC%83%89%EA%B8%B0.jpg", "https://ventrix.kr/guide/bing-webmaster-tools/%EB%B2%A4%ED%8A%B8%EB%A6%AD%EC%8A%A4-%EB%8C%80%EC%A0%84-%EB%B9%99%EC%9B%B9%EB%A7%88%EC%8A%A4%ED%84%B0-%EA%B2%80%EC%83%89%EC%84%B1%EA%B3%BC-%EC%A7%80%ED%91%9C.jpg", "https://ventrix.kr/guide/bing-webmaster-tools/%EB%B2%A4%ED%8A%B8%EB%A6%AD%EC%8A%A4-%EB%8C%80%EC%A0%84-%EB%B9%99%EC%9B%B9%EB%A7%88%EC%8A%A4%ED%84%B0-%EA%B2%80%EC%83%89%EC%84%B1%EA%B3%BC-%EC%9C%A0%ED%98%95%ED%95%84%ED%84%B0.jpg", "https://ventrix.kr/guide/bing-webmaster-tools/%EB%B2%A4%ED%8A%B8%EB%A6%AD%EC%8A%A4-%EB%8C%80%EC%A0%84-%EB%B9%99%EC%9B%B9%EB%A7%88%EC%8A%A4%ED%84%B0-%EA%B2%80%EC%83%89%EC%84%B1%EA%B3%BC-%EA%B2%80%EC%83%89%EC%96%B4.jpg", "https://ventrix.kr/guide/bing-webmaster-tools/%EB%B2%A4%ED%8A%B8%EB%A6%AD%EC%8A%A4-%EB%8C%80%EC%A0%84-%EB%B9%99%EC%9B%B9%EB%A7%88%EC%8A%A4%ED%84%B0-AI%EC%84%B1%EA%B3%BC-%EC%9D%B8%EC%9A%A9%EC%B6%94%EC%9D%B4.jpg", "https://ventrix.kr/guide/bing-webmaster-tools/%EB%B2%A4%ED%8A%B8%EB%A6%AD%EC%8A%A4-%EB%8C%80%EC%A0%84-%EB%B9%99%EC%9B%B9%EB%A7%88%EC%8A%A4%ED%84%B0-AI%EC%84%B1%EA%B3%BC-%EC%9D%B8%EC%9A%A9%ED%8E%98%EC%9D%B4%EC%A7%80.jpg", "https://ventrix.kr/guide/bing-webmaster-tools/%EB%B2%A4%ED%8A%B8%EB%A6%AD%EC%8A%A4-%EB%8C%80%EC%A0%84-%EB%B9%99%EC%9B%B9%EB%A7%88%EC%8A%A4%ED%84%B0-%EC%82%AC%EC%9D%B4%ED%8A%B8%EC%8A%A4%EC%BA%94-%EA%B2%B0%EA%B3%BC.jpg", "https://ventrix.kr/guide/bing-webmaster-tools/%EB%B2%A4%ED%8A%B8%EB%A6%AD%EC%8A%A4-%EB%8C%80%EC%A0%84-%EB%B9%99%EC%9B%B9%EB%A7%88%EC%8A%A4%ED%84%B0-%ED%82%A4%EC%9B%8C%EB%93%9C%EC%A1%B0%EC%82%AC-%EB%B9%99%EC%83%81%EC%9C%8410.jpg", "https://ventrix.kr/guide/bing-webmaster-tools/%EB%B2%A4%ED%8A%B8%EB%A6%AD%EC%8A%A4-%EB%8C%80%EC%A0%84-%EB%B9%99%EC%9B%B9%EB%A7%88%EC%8A%A4%ED%84%B0-%EB%B0%B1%EB%A7%81%ED%81%AC-%EC%9A%94%EC%95%BD.jpg", "https://ventrix.kr/guide/bing-webmaster-tools/%EB%B2%A4%ED%8A%B8%EB%A6%AD%EC%8A%A4-%EB%8C%80%EC%A0%84-%EB%B9%99%EC%9B%B9%EB%A7%88%EC%8A%A4%ED%84%B0-robots%EA%B2%80%EC%82%AC-AI%EB%B4%87%ED%97%88%EC%9A%A9.jpg"], "mainEntityOfPage": "https://ventrix.kr/guide/bing-webmaster-tools/", "about": [{"@type": "SoftwareApplication", "name": "Bing Webmaster Tools", "applicationCategory": "WebApplication", "publisher": {"@type": "Organization", "name": "Microsoft"}}, {"@type": "Thing", "name": "IndexNow"}, {"@type": "Thing", "name": "AI Performance"}, {"@type": "Thing", "name": "검색엔진 최적화(SEO)"}], "citation": ["https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/", "https://blogs.bing.com/search/2026/6/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare/", "https://blogs.bing.com/webmaster/2026/10/introducing-topics-portfolio-beta-in-ai-performance/", "https://blogs.bing.com/webmaster/2025/6/Start-Using-Bing-Webmaster-Tools-to-Improve-Your-Site-Visibility/", "https://www.bing.com/webmasters/help/add-and-verify-site-12184f8b", "https://www.indexnow.org/documentation", "https://www.bing.com/indexnow"]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://ventrix.kr/"}, {"@type": "ListItem", "position": 2, "name": "가이드", "item": "https://ventrix.kr/guide/"}, {"@type": "ListItem", "position": 3, "name": "빙 웹마스터도구 사용법", "item": "https://ventrix.kr/guide/bing-webmaster-tools/"}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "빙 웹마스터도구는 무료인가요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 사이트 등록과 두 가지 성과 보고서, 사이트 점검, 경쟁 페이지와 링크 확인까지 비용 없이 씁니다. IndexNow도 마이크로소프트가 무료 공개 규약이라고 밝힌 방식입니다."}}, {"@type": "Question", "name": "빙 웹마스터도구 바로가기 주소는 어디인가요?", "acceptedAnswer": {"@type": "Answer", "text": "공식 주소는 www.bing.com/webmasters 입니다. 접속해 로그인하면 등록한 사이트 목록이 나오고, 처음이라면 Add a site로 등록을 시작합니다. 빙 웹마스터 도구, Bing Webmaster Tools 모두 같은 서비스를 가리킵니다."}}, {"@type": "Question", "name": "구글 서치콘솔에 등록했으면 빙은 따로 안 해도 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "따로 등록해야 빙 쪽 데이터를 볼 수 있습니다. 다만 서치콘솔에 확인된 사이트라면 빙의 가져오기 기능으로 소유권 확인 없이 사이트맵까지 한 번에 옮겨지니, 실제로 드는 시간은 몇 분입니다."}}, {"@type": "Question", "name": "빙에 알리면 네이버에도 반영되나요?", "acceptedAnswer": {"@type": "Answer", "text": "IndexNow 알림은 네이버를 포함한 참여 검색엔진에 함께 전달됩니다. 네이버 검색 결과에 실제로 나오는지는 네이버의 수집과 평가에 달려 있고, 네이버 서치어드바이저 등록은 따로 해 두는 것이 좋습니다."}}, {"@type": "Question", "name": "AI 성과 보고서의 인용은 어느 서비스 기준인가요?", "acceptedAnswer": {"@type": "Answer", "text": "세 곳의 합계입니다. 코파일럿, 빙 검색 결과 위에 뜨는 AI 요약, 그리고 마이크로소프트와 제휴한 일부 AI 서비스입니다. 화면 위 'Citation sources: Microsoft Copilots and Partners' 줄이 그 범위를 가리킵니다."}}, {"@type": "Question", "name": "URL 제출 한도는 몇 건인가요?", "acceptedAnswer": {"@type": "Answer", "text": "사이트마다 다르고, URL Submission 창에 오늘 남은 한도가 나옵니다. 저희가 관리하는 사이트 가운데 오래 운영한 곳은 하루 1만 건까지 열려 있었고, 적은 곳은 하루 100건 수준이었습니다. 한도가 작다면 IndexNow를 함께 쓰세요."}}, {"@type": "Question", "name": "AI 성과의 Grounding Queries 표가 비어 있어요. 오류인가요?", "acceptedAnswer": {"@type": "Answer", "text": "오류가 아닙니다. 빙은 이 표가 전체 인용 활동의 표본이라고 안내합니다. 인용 횟수가 적은 사이트는 페이지별 인용은 보이는데 검색 문구 표는 비어 있을 수 있습니다. 인용이 쌓이면 표와 Topics Portfolio 탭이 차례로 채워집니다."}}]}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SE8M8NCDX7"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-SE8M8NCDX7');
+</script>
+<link rel="stylesheet" href="/assets/v23.css?v=20260924r">
+<style>.phero h1 em{font-style:normal}.article{padding-bottom:40px}section{padding:90px 0}
+.article figure{margin:30px 0}.article figure a{display:block;border-radius:20px}.article figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:20px;background:#fff}
+.article figure.narrow img{max-width:560px;margin:0 auto}.article figure.chat img{max-width:364px;margin:0 auto}
+.article figcaption{font-size:13.5px;color:var(--mut);margin-top:12px;padding:0 8px;border-top:0;line-height:1.6;text-align:center}
+.article .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0}.article .stats div{background:var(--blue2);border-radius:20px;padding:18px 20px}
+.article .stats b{display:block;font-size:26px;color:var(--ink);line-height:1.3;letter-spacing:-.02em}.article .stats span{font-size:13.5px;color:var(--ink2)}
+.article p>a{color:var(--blue);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.article mark{background:var(--yel2);color:var(--ink);padding:0 3px;border-radius:3px}
+.article h2{scroll-margin-top:90px}
+@media(max-width:700px){.article .stats{grid-template-columns:1fr}.article figcaption{font-size:13px}}
+.article figure{margin:34px 0}.article figure img{box-shadow:0 18px 44px rgba(18,21,28,.07)}
+.article figure.lead img{border:0;box-shadow:0 24px 60px rgba(18,21,28,.09)}
+.flow{margin:22px 0}.flow .check{position:relative;margin:0 0 16px}.flow .check+.check::before{content:"";position:absolute;left:30px;top:-17px;width:2px;height:16px;background:linear-gradient(var(--blue2),var(--blue))}
+.flow .check .tt,.pair .check .tt{font-size:17px}
+.article ul.uses{list-style:none;margin:20px 0;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.uses li{margin:0;background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px 18px;font-size:15px;line-height:1.55;color:var(--ink);font-weight:700}
+.uses li svg{display:block;width:44px;height:44px;padding:10px;border-radius:13px;background:var(--blue2);color:var(--blue);margin-bottom:14px}
+.pair,.cmp2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:20px 0}.pair .check,.cmp2 .check{margin:0}
+.pair .check.y,.cmp2 .check.y{border-left-color:var(--yel)}
+.cmp2 .check p{margin:0;font-size:15.5px;color:var(--ink2)}.cmp2 .k{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.04em;padding:4px 10px;border-radius:999px;background:var(--blue2);color:var(--blue);margin-bottom:10px}.cmp2 .y .k{background:var(--yel2);color:#8a5d00}
+.article ul.tl{list-style:none;margin:22px 0;padding:0}
+.tl li{position:relative;padding:0 0 0 40px;margin:0 0 18px}.tl li:last-child{margin-bottom:0}
+.tl li::before{content:"";position:absolute;left:5px;top:7px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--blue);box-sizing:content-box}
+.tl li:not(:last-child)::after{content:"";position:absolute;left:13px;top:30px;bottom:-14px;width:2px;background:var(--line)}
+.article ul.causes{list-style:none;margin:22px 0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;counter-reset:c}
+.causes li{counter-increment:c;margin:0;background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px 20px;font-size:15px;line-height:1.7}
+.causes li::before{content:"0" counter(c);display:block;font-size:13px;font-weight:900;color:var(--blue);letter-spacing:.06em;margin-bottom:8px}
+.article .kpis{grid-template-columns:repeat(3,1fr);margin:26px 0;gap:12px}.article .kpis div{padding:22px 22px 20px}
+.article .kpis b{font-size:40px}.article .kpis b em{font-style:normal;font-size:.5em;margin-left:3px;color:var(--ink2)}.article .kpis b i{font-style:normal}
+.article .kpis span{display:block;margin-top:8px}
+.article .faq{margin-top:22px}.article .faq .a{line-height:1.8}
+@media(max-width:860px){.article ul.uses{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){.pair,.cmp2,.article ul.causes{grid-template-columns:1fr}.article .kpis{grid-template-columns:1fr 1fr 1fr;gap:8px}.article .kpis div{padding:16px 12px}.article .kpis b{font-size:23px}.article .kpis span{font-size:12px;line-height:1.45}.uses li{padding:16px 14px;font-size:14.5px}.uses li svg{width:38px;height:38px;padding:8px;margin-bottom:10px}.faq summary{font-size:16px;gap:12px}}
+.article figure.vid .vbox{position:relative;aspect-ratio:16/9;border-radius:20px;overflow:hidden;background:#0d1b33;box-shadow:0 18px 44px rgba(18,21,28,.07)}.article figure.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.article table{border-radius:16px;overflow:hidden;border-collapse:separate;border-spacing:0;border:1px solid var(--line)}.article table th,.article table td{border:0;border-bottom:1px solid var(--line);line-height:1.6}.article table tr:last-child td{border-bottom:0}.article table thead th{background:#12151c;color:#fff;font-size:14.5px}.article table td:first-child{font-weight:700;color:var(--ink);background:#fff8e6}@media(max-width:700px){.article table,.article table tbody,.article table tr,.article table td{display:block;width:100%;min-width:0}.article table{border:0;border-radius:0;overflow:visible;white-space:normal}.article table thead{display:none}.article table tr{border:1px solid var(--line);border-radius:16px;overflow:hidden;margin:0 0 12px;background:#fff}.article table td{border-bottom:1px solid var(--line);font-size:14.5px;padding:12px 16px}.article table td:last-child{border-bottom:0}.article table td:first-child{font-size:15px}.article table td[data-label]:not(:first-child)::before{content:attr(data-label);display:block;font-size:12px;font-weight:800;color:var(--blue);margin-bottom:4px}}.phero h1 .mbr{display:none}@media(max-width:700px){.phero h1 .mbr{display:inline}}.article .contact-line{margin:16px 0 40px;text-align:center;font-size:15px;color:var(--ink2)}.article .contact-line a{font-weight:700;color:var(--blue)}.article ol:not(.toc ol){padding-left:22px}.article ol:not(.toc ol) li{margin:6px 0}.article code{background:#eef0fe;color:#12151c;padding:1px 6px;border-radius:6px;font-size:.92em;white-space:nowrap}</style>
+<style>nav.top ul a{white-space:nowrap}@media(max-width:1239px){nav.top ul{gap:22px}}</style>
+</head>
+<body>
+
+<nav class="top" id="nav" aria-label="주요 메뉴">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="벤트릭스 홈으로"><img src="/assets/v-mark.svg" alt="" width="40" height="40">VENTRIX</a>
+    <ul>
+      <li><a href="/about/">회사소개</a></li>
+      <li><a href="/services/google-maps-seo/">지도 상위노출</a></li>
+      <li><a href="/services/google-seo/">SEO 대행</a></li>
+      <li><a href="/services/ai-seo/">AI 최적화</a></li>
+      <li><a href="/services/geo-consulting/">GEO 컨설팅</a></li><li><a href="/services/hospital-marketing/">병원 마케팅</a></li>
+      <li><a href="/#result">성과</a></li>
+      <li><a href="/guide/">가이드</a></li>
+    </ul>
+    <div class="nbtn">
+      <a class="pill p2" href="https://open.kakao.com/o/soXPYcFi" target="_blank" rel="noopener">카카오톡 상담</a>
+      <a class="pill p1" href="/#contact">무료 진단 받기</a>
+    </div>
+    <button class="burger" id="burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mnav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</nav>
+<div class="mnav" id="mnav">
+  <a href="/about/">회사소개</a><a href="/services/google-maps-seo/">구글지도 상위노출</a><a href="/services/google-seo/">구글 SEO 대행</a><a href="/services/ai-seo/">AI 검색 최적화</a><a href="/services/geo-consulting/">GEO 컨설팅</a><a href="/services/hospital-marketing/">병원 마케팅</a><a href="/guide/">가이드</a><a href="/#result">성과</a>
+  <a class="pill p2" href="https://open.kakao.com/o/soXPYcFi" target="_blank" rel="noopener">카카오톡 상담</a>
+  <a class="pill p1" href="/#contact">무료 진단 받기</a>
+</div>
+
+<main id="content">
+<header class="phero">
+  <div class="wrap">
+    <nav class="bc" aria-label="현재 위치"><a href="/">홈</a><span class="sep">/</span><a href="/guide/">가이드</a><span class="sep">/</span><span aria-current="page">빙 웹마스터도구 사용법</span></nav>
+    <h1>빙 웹마스터도구 등록 방법과 사용법<br>서치콘솔 가져오기부터<br> <em>AI 인용 보고서</em>까지</h1>
+    <p>빙 웹마스터도구는 마이크로소프트 빙 검색과 코파일럿 AI 답변에서 내 홈페이지가 어떻게 쓰이는지 확인하는 무료 관리 화면입니다. 저희가 관리해 온 병원 홈페이지의 실제 화면 15장으로, 등록 순서와 메뉴별로 볼 곳을 정리했습니다.</p>
+  </div>
+</header>
+
+<article class="article">
+  <p class="updated">최종 업데이트 2026.11.15 · 작성 이규엽 (벤트릭스 대표, 구글 지도·검색·AI 상위노출 관리)</p>
+  <p style="margin:0 0 22px;padding:14px 20px;border:1px solid #d6dcea;border-radius:10px;background:#f5f7fc">빙 웹마스터도구 공식 사이트 바로가기: <a href="https://www.bing.com/webmasters" target="_blank" rel="noopener"><strong>www.bing.com/webmasters</strong></a></p>
+
+  <div class="keytake">
+    <div class="tt">핵심 요약</div>
+    <ul>
+      <li>빙 웹마스터도구(Bing Webmaster Tools)는 빙 검색 노출과 클릭, 색인 상태, 그리고 <strong>코파일럿 AI 답변 인용</strong>을 보여 주는 마이크로소프트의 무료 도구입니다.</li>
+      <li>구글 서치콘솔에 등록된 사이트라면 <strong>가져오기 한 번</strong>으로 소유권 확인 없이 등록이 끝납니다.</li>
+      <li>새 글은 사이트맵과 <strong>IndexNow</strong>로 알립니다. IndexNow로 보낸 알림은 빙과 함께 네이버, 얀덱스 같은 참여 검색엔진에 공유됩니다.</li>
+      <li>AI 성과 보고서는 코파일럿과 빙 AI 요약이 어느 페이지를 출처로 인용했는지 보여 줍니다. 2026년에 의도, 주제, 인용 점유율 기능이 더해졌습니다.</li>
+      <li>한 달에 한 번, 다섯 화면만 확인하면 됩니다.</li>
+    </ul>
+  </div>
+
+  <div class="toc">
+    <div class="tt">목차</div>
+    <ol>
+      <li><a href="#s1">빙 웹마스터도구가 보여 주는 것</a></li>
+      <li><a href="#s2">등록 방법과 소유권 확인</a></li>
+      <li><a href="#s3">등록 직후 추천 항목</a></li>
+      <li><a href="#s4">새 글 알리는 세 가지 길</a></li>
+      <li><a href="#s5">색인 확인</a></li>
+      <li><a href="#s6">검색 성과 보고서</a></li>
+      <li><a href="#s7">코파일럿 인용 확인</a></li>
+      <li><a href="#s8">서치콘솔에 없는 점검 도구</a></li>
+      <li><a href="#s9">월 1회 점검표</a></li>
+      <li><a href="#s10">FAQ 6문항</a></li>
+    </ol>
+  </div>
+
+  <p>안녕하세요, 벤트릭스 대표 이규엽입니다.</p>
+  <p><mark>빙 웹마스터도구는 내 홈페이지가 빙 검색에 몇 번 보이고 몇 번 클릭됐는지, 빙이 페이지를 제대로 색인했는지, 코파일럿 같은 AI 답변이 근거로 삼은 페이지가 무엇인지를 보여 주는 마이크로소프트의 공식 관리 화면입니다.</mark> 구글에 서치콘솔이 있다면 빙에는 이 도구가 있습니다.</p>
+  <p>찾는 분도 꾸준합니다. 저희가 10월에 조회한 국내 구글 검색량 데이터에서 '빙 웹마스터도구'는 월 1,600회, 붙여 쓴 '빙웹마스터도구'는 800회였습니다. 그런데 상위에 뜨는 글 대부분이 2020년에서 2025년 초 사이 화면이라, 2026년에 생긴 AI 성과 보고서까지 다룬 글은 찾기 어렵습니다.</p>
+  <p>그래서 오늘은 저희가 관리해 온 피부과 홈페이지의 실제 빙 웹마스터도구 화면을 순서대로 보여 드리겠습니다. 등록은 몇 분이면 끝나고, 그다음부터는 한 달에 한 번 다섯 화면만 보면 됩니다.</p>
+
+  <figure class="lead rv">
+    <a href="벤트릭스-대전-빙웹마스터-월간점검5가지.jpg" target="_blank" rel="noopener"><picture><source media="(max-width:700px)" srcset="벤트릭스-대전-빙웹마스터-월간점검5가지-m.jpg" width="720" height="1542"><img src="벤트릭스-대전-빙웹마스터-월간점검5가지.jpg" width="1600" height="660" alt="빙 웹마스터에서 한 달에 한 번 확인할 5가지. 검색 성과, AI 성과, 사이트맵, URL 제출, 사이트 스캔" loading="lazy"></picture></a>
+  </figure>
+
+  <h2 id="s1">1. 빙 웹마스터도구의 역할과 메뉴 구성</h2>
+  <p>마이크로소프트는 이 도구를 <strong>사이트의 실적 데이터와 무료 SEO, GEO 도구를 함께 주는 곳</strong>이라고 소개합니다. 메뉴 이름은 영어지만, 구글 서치콘솔을 써 보셨다면 대부분 짝이 맞습니다.</p>
+  <table>
+    <thead><tr><th>빙 메뉴</th><th>보여 주는 것</th><th>서치콘솔에서 비슷한 곳</th></tr></thead>
+    <tbody>
+      <tr><td data-label="빙 메뉴">Search Performance</td><td data-label="보여 주는 것">빙 검색 노출, 클릭, 클릭률, 평균 순위, 검색어</td><td data-label="서치콘솔에서 비슷한 곳">실적</td></tr>
+      <tr><td data-label="빙 메뉴">AI Performance</td><td data-label="보여 주는 것">코파일럿과 빙 AI 요약의 출처 인용 횟수, 인용된 페이지</td><td data-label="서치콘솔에서 비슷한 곳">생성형 AI</td></tr>
+      <tr><td data-label="빙 메뉴">URL Inspection</td><td data-label="보여 주는 것">주소 하나의 색인 여부와 SEO, GEO 문제</td><td data-label="서치콘솔에서 비슷한 곳">URL 검사</td></tr>
+      <tr><td data-label="빙 메뉴">Site Explorer</td><td data-label="보여 주는 것">폴더별 색인, 경고, 제외 페이지 수</td><td data-label="서치콘솔에서 비슷한 곳">페이지 색인 생성</td></tr>
+      <tr><td data-label="빙 메뉴">Sitemaps</td><td data-label="보여 주는 것">제출한 사이트맵 처리 상태</td><td data-label="서치콘솔에서 비슷한 곳">Sitemaps</td></tr>
+      <tr><td data-label="빙 메뉴">URL Submission, IndexNow</td><td data-label="보여 주는 것">새 글과 고친 글을 바로 알리는 창구</td><td data-label="서치콘솔에서 비슷한 곳">색인 생성 요청</td></tr>
+      <tr><td data-label="빙 메뉴">Keyword Research</td><td data-label="보여 주는 것">검색어별 빙 상위 10개 페이지</td><td data-label="서치콘솔에서 비슷한 곳">없음</td></tr>
+      <tr><td data-label="빙 메뉴">Site Scan</td><td data-label="보여 주는 것">사이트 전체 기술 점검(오류, 경고, 고치는 법)</td><td data-label="서치콘솔에서 비슷한 곳">없음</td></tr>
+    </tbody>
+  </table>
+  <p>표 아래 두 줄은 서치콘솔에 없는 메뉴입니다. 경쟁 페이지를 확인하고 사이트 전체를 점검하는 데 따로 도구를 사지 않아도 된다는 점이 빙 웹마스터도구의 숨은 장점입니다.</p>
+
+  <h2 id="s2">2. 서치콘솔 가져오기와 직접 추가, 두 가지 등록법</h2>
+  <figure class="lead rv">
+    <a href="벤트릭스-대전-빙웹마스터-등록3단계.jpg" target="_blank" rel="noopener"><picture><source media="(max-width:700px)" srcset="벤트릭스-대전-빙웹마스터-등록3단계-m.jpg" width="720" height="1000"><img src="벤트릭스-대전-빙웹마스터-등록3단계.jpg" width="1600" height="640" alt="빙 웹마스터도구 등록 3단계. 로그인, 사이트 추가(서치콘솔에서 가져오기), 새 글 알리기(사이트맵과 IndexNow)" loading="lazy"></picture></a>
+  </figure>
+  <p>그림의 세 단계를 실제로 누르는 순서로 나누면 다섯 단계입니다.</p>
+  <ol>
+    <li><strong>접속과 로그인</strong>: <a href="https://www.bing.com/webmasters" target="_blank" rel="noopener">bing.com/webmasters</a>에 들어가 로그인합니다.</li>
+    <li><strong>사이트 추가</strong>: 첫 화면에서 Add a site를 누릅니다.</li>
+    <li><strong>등록법 고르기</strong>: 서치콘솔에서 가져오기(Import)와 URL 직접 추가 가운데 하나를 고릅니다.</li>
+    <li><strong>소유권 확인</strong>: 직접 추가를 골랐다면 XML 파일, 메타 태그, DNS 레코드, Domain Connect 가운데 한 방법으로 확인합니다. 가져오기는 이 단계가 없습니다.</li>
+    <li><strong>사이트맵과 숫자 확인</strong>: 직접 추가라면 사이트맵을 제출하고(가져오기는 함께 옮겨집니다), 약 48시간 뒤 검색 성과 숫자를 확인합니다.</li>
+  </ol>
+  <p>bing.com/webmasters 에 접속해 로그인하고 <strong>Add a site</strong>를 누르면 아래 창이 뜹니다. 방법은 두 가지입니다.</p>
+  <figure class="rv">
+    <a href="벤트릭스-대전-빙웹마스터-사이트추가-두방법.jpg" target="_blank" rel="noopener"><picture><source media="(max-width:700px)" srcset="벤트릭스-대전-빙웹마스터-사이트추가-두방법-m.jpg" width="372" height="799"><img src="벤트릭스-대전-빙웹마스터-사이트추가-두방법.jpg" width="768" height="502" alt="빙 웹마스터도구 사이트 추가 창. 왼쪽은 Google Search Console에서 가져오기(Import), 오른쪽은 사이트 주소를 직접 입력하는 Add your site manually" loading="lazy"></picture></a>
+  </figure>
+  <table>
+    <thead><tr><th>구분</th><th>서치콘솔에서 가져오기</th><th>직접 추가</th></tr></thead>
+    <tbody>
+      <tr><td data-label="구분">소유권 확인</td><td data-label="서치콘솔에서 가져오기">필요 없음, 가져오면 자동 확인</td><td data-label="직접 추가">아래 네 방법 중 하나</td></tr>
+      <tr><td data-label="구분">사이트맵</td><td data-label="서치콘솔에서 가져오기">서치콘솔에 낸 사이트맵을 함께 가져옴</td><td data-label="직접 추가">따로 제출</td></tr>
+      <tr><td data-label="구분">이럴 때 고릅니다</td><td data-label="서치콘솔에서 가져오기">서치콘솔에 이미 등록된 사이트</td><td data-label="직접 추가">서치콘솔을 안 쓰거나 다른 계정에 있을 때</td></tr>
+    </tbody>
+  </table>
+  <p><mark>서치콘솔을 쓰고 있다면 왼쪽 Import가 가장 빠릅니다.</mark> 빙이 서치콘솔 계정에서 확인된 사이트 목록을 보여 주고, 고른 사이트를 사이트맵과 함께 한 번에 옮겨 줍니다. 빙 도움말 기준으로 한 번에 사이트 100개까지 가져올 수 있습니다.</p>
+  <p>직접 추가할 때는 소유권을 확인해야 합니다. 빙이 안내하는 방법은 <strong>XML 확인 파일을 사이트 맨 위 경로에 올리기, 메타 태그를 첫 화면에 넣기, 도메인 DNS에 레코드 추가하기, Domain Connect로 도메인 업체 계정에서 바로 승인하기</strong>입니다. 저희는 10월 14일 한 피부과의 영어 홈페이지를 XML 파일 방식으로 등록했습니다. 파일을 올린 뒤 확인을 요청하자 바로 확인이 끝났습니다.</p>
+  <p>등록이 끝나도 숫자가 바로 차지는 않습니다. 빙은 데이터가 보이기까지 보통 48시간 정도 걸린다고 안내합니다.</p>
+
+  <h2 id="s3">3. 등록 직후 먼저 볼 추천 항목 5가지</h2>
+  <p>첫 화면 맨 위의 <strong>Top Recommendations</strong>입니다. 빙이 사이트를 읽고 먼저 고칠 일을 순서대로 띄워 줍니다. 아래는 앞에서 말한 영어 홈페이지를 등록하고 사흘 뒤에 본 화면입니다.</p>
+  <figure class="rv">
+    <a href="벤트릭스-대전-빙웹마스터-홈-추천항목.jpg" target="_blank" rel="noopener"><img src="벤트릭스-대전-빙웹마스터-홈-추천항목.jpg" width="768" height="338" alt="빙 웹마스터도구 홈의 Top Recommendations. IndexNow 설정, 짧은 메타 설명, 같은 메타 설명이 많은 페이지, 품질 높은 도메인의 인바운드 링크 부족, 짧은 페이지 제목" loading="lazy"></a>
+  </figure>
+  <ol>
+    <li><strong>IndexNow 설정</strong>: 새 글과 바뀐 글을 바로 알리는 방법입니다. 4장에서 다룹니다.</li>
+    <li><strong>메타 설명이 짧은 페이지</strong>: 검색 결과 제목 아래에 뜨는 설명입니다. 페이지 내용을 한두 문장으로 담아 늘립니다.</li>
+    <li><strong>같은 메타 설명을 쓰는 페이지</strong>: 시술 페이지마다 같은 설명이 들어가 있으면 빙이 서로를 구별하기 어렵습니다. 페이지마다 다르게 씁니다.</li>
+    <li><strong>품질 높은 도메인의 인바운드 링크 부족</strong>: 다른 믿을 만한 사이트에서 우리 페이지로 오는 링크입니다. 언론 보도, 협회, 지역 안내 사이트 등재가 여기에 해당합니다.</li>
+    <li><strong>짧은 페이지 제목</strong>: 브라우저 탭과 검색 결과에 뜨는 제목입니다. 진료 과목과 지역, 병원 이름이 들어가게 늘립니다.</li>
+  </ol>
+  <p>오른쪽 Investigate를 누르면 해당 페이지 목록이 나옵니다. 위에서부터 하나씩 고치면 다음 방문 때 그 줄이 사라집니다.</p>
+
+  <h2 id="s4">4. 사이트맵, URL 제출, IndexNow로 새 글 알리기</h2>
+  <p>세 가지 길이 있습니다. 사이트 전체는 <strong>사이트맵</strong>, 급한 몇 쪽은 <strong>URL 제출</strong>, 그리고 앞으로 생길 글은 <strong>IndexNow</strong>로 자동으로 알립니다.</p>
+  <figure class="rv">
+    <a href="벤트릭스-대전-빙웹마스터-사이트맵-성공.jpg" target="_blank" rel="noopener"><picture><source media="(max-width:700px)" srcset="벤트릭스-대전-빙웹마스터-사이트맵-성공-m.jpg" width="384" height="397"><img src="벤트릭스-대전-빙웹마스터-사이트맵-성공.jpg" width="768" height="710" alt="Sitemaps 화면. 알려진 사이트맵 3, 오류 0, 경고 0, 발견된 URL 325, 사이트맵별 마지막 크롤 10월 14일과 상태 Success" loading="lazy"></picture></a>
+  </figure>
+  <p>Sitemaps 화면 오른쪽 위 Submit sitemap에 sitemap.xml 주소를 넣으면 됩니다. 위 피부과 홈페이지는 한국어와 영어 사이트맵 3개에서 URL 325개를 찾았고, 모두 <strong>Success</strong>입니다. 마지막 크롤 날짜가 이 화면을 연 날의 사흘 전인 것처럼, 빙은 정상 사이트맵을 하루에 한 번 이상 다시 읽는다고 밝혔습니다. 사이트맵 하나에는 URL 50,000개, 50MB까지 담습니다.</p>
+  <p>급한 페이지는 URL Submission에서 주소를 한 줄에 하나씩 넣어 보냅니다.</p>
+  <figure class="narrow rv">
+    <a href="벤트릭스-대전-빙웹마스터-URL제출-하루한도.jpg" target="_blank" rel="noopener"><picture><source media="(max-width:700px)" srcset="벤트릭스-대전-빙웹마스터-URL제출-하루한도-m.jpg" width="420" height="190"><img src="벤트릭스-대전-빙웹마스터-URL제출-하루한도.jpg" width="640" height="466" alt="Submit URLs 창. 오늘 남은 한도 10000 URLs, 한 줄에 URL 하나씩 입력하는 칸과 Submit 버튼" loading="lazy"></picture></a>
+    <figcaption>오래 운영한 피부과 홈페이지의 하루 제출 한도. 한도는 사이트마다 따로 정해집니다.</figcaption>
+  </figure>
+  <p>하루 한도는 사이트마다 다릅니다. 이 피부과 홈페이지는 하루 10,000건이었고, 같은 계정의 다른 사이트는 하루 100건, 한 달 1,500건이었습니다. 빙은 사이트의 운영 기간과 검색 노출 같은 신호로 한도를 정한다고 설명합니다.</p>
+  <p><mark>앞으로 올릴 글까지 생각하면 IndexNow를 켜 두는 것이 가장 효율적입니다.</mark> IndexNow는 사이트 맨 위 경로에 키 파일 하나를 두고, 글이 생기거나 바뀌거나 지워질 때마다 그 주소를 검색엔진에 바로 알리는 공개 규약입니다. 빙은 2025년 11월 공지에서 실시간 URL 제출의 기본 방법으로 IndexNow를 권했습니다.</p>
+  <table>
+    <thead><tr><th>항목</th><th>내용</th></tr></thead>
+    <tbody>
+      <tr><td data-label="항목">참여 검색엔진</td><td data-label="내용">Microsoft Bing, Naver, Seznam.cz, Yandex, Yep</td></tr>
+      <tr><td data-label="항목">공유 방식</td><td data-label="내용">한 곳에 알리면 참여 검색엔진 모두에 공유</td></tr>
+      <tr><td data-label="항목">키 파일</td><td data-label="내용">영문, 숫자, 하이픈 8~128자로 만든 키를 같은 이름의 txt 파일로 사이트 맨 위 경로에 둠</td></tr>
+      <tr><td data-label="항목">한 번에 보내는 양</td><td data-label="내용">주소 하나씩, 또는 한 번에 최대 10,000개</td></tr>
+    </tbody>
+  </table>
+  <p>참여 검색엔진에 <strong>네이버</strong>가 들어 있다는 점을 눈여겨보세요. 국내 병원과 매장 홈페이지라면 IndexNow 한 번으로 빙과 네이버에 함께 새 글을 알릴 수 있습니다. 워드프레스는 플러그인으로, 다른 홈페이지는 글 저장 때 알림이 나가도록 설정합니다.</p>
+
+  <h2 id="s5">5. URL 검사와 사이트 탐색기로 보는 색인 상태</h2>
+  <p>주소 하나는 <strong>URL Inspection</strong>, 사이트 전체는 <strong>Site Explorer</strong>에서 봅니다.</p>
+  <figure class="rv">
+    <a href="벤트릭스-대전-빙웹마스터-URL검사-색인됨.jpg" target="_blank" rel="noopener"><picture><source media="(max-width:700px)" srcset="벤트릭스-대전-빙웹마스터-URL검사-색인됨-m.jpg" width="500" height="490"><img src="벤트릭스-대전-빙웹마스터-URL검사-색인됨.jpg" width="768" height="730" alt="URL Inspection 결과. Indexed successfully, URL can appear on Bing, SEO/GEO 문제 2건(이미지 alt 속성 누락, HTML 크기 과다), 마크업 2종 발견, Request indexing 버튼" loading="lazy"></picture></a>
+  </figure>
+  <p>레이저 시술 소개 페이지를 검사한 화면입니다. <strong>Indexed successfully, URL can appear on Bing</strong>은 빙 색인에 올라 검색 결과에 나올 수 있다는 뜻입니다. 그 아래 <strong>SEO/GEO issues</strong>는 이 페이지에서 고칠 점입니다. 여기서는 이미지 설명(alt)이 빠진 곳과 HTML 크기가 큰 점을 짚었습니다. <strong>Markup types found</strong>는 페이지에 들어 있는 구조화 데이터 종류입니다.</p>
+  <p>Live URL 탭은 지금 이 순간의 페이지를 빙이 새로 읽은 결과를 보여 주고, 글을 고쳤다면 오른쪽 위 <strong>Request indexing</strong>으로 다시 읽어 달라고 요청합니다.</p>
+  <figure class="rv">
+    <a href="벤트릭스-대전-빙웹마스터-사이트탐색기.jpg" target="_blank" rel="noopener"><picture><source media="(max-width:700px)" srcset="벤트릭스-대전-빙웹마스터-사이트탐색기-m.jpg" width="500" height="520"><img src="벤트릭스-대전-빙웹마스터-사이트탐색기.jpg" width="768" height="820" alt="Site Explorer 화면. 폴더 트리, 크롤 정보 막대(Indexed 519, Error 0, Warning 121, Excluded 8), 페이지 목록과 선택한 홈 페이지의 Indexed 상태, 최초 발견일, HTTP 200, Inspect URL, Block URL, Request indexing 버튼" loading="lazy"></picture></a>
+  </figure>
+  <p>Site Explorer는 홈페이지를 폴더 나무처럼 펼쳐 보여 줍니다. 위 막대는 색인된 페이지와 오류, 경고, 제외 페이지 수입니다. 이 홈페이지는 오류가 0개입니다. 페이지를 하나 누르면 오른쪽에 <strong>빙이 처음 발견한 날짜, 마지막으로 읽은 날짜, 응답 코드</strong>가 나오고, 그 자리에서 검사와 색인 요청, 차단(Block URL)까지 할 수 있습니다.</p>
+  <p>구글 쪽 색인 상태는 서치콘솔 URL 검사로 봅니다. 페이지가 많다면 <a href="/guide/search-console-api/">구글 서치콘솔 API 사용법</a>대로 여러 주소를 한 번에 조회해 두면, 빙에는 있는데 구글에는 없는 페이지가 바로 보입니다.</p>
+
+  <h2 id="s6">6. 검색 성과 보고서 읽는 법</h2>
+  <p>빙 검색에서 우리 홈페이지가 받은 노출과 클릭을 보는 곳입니다. 아래는 피부과 홈페이지의 지난 3개월 화면입니다.</p>
+  <figure class="rv">
+    <a href="벤트릭스-대전-빙웹마스터-검색성과-지표.jpg" target="_blank" rel="noopener"><img src="벤트릭스-대전-빙웹마스터-검색성과-지표.jpg" width="768" height="640" alt="Search Performance 3개월 화면. 총 클릭, 총 노출, 평균 클릭률 2.43%와 7월 말부터 10월 중순까지 일별 클릭과 노출 그래프" loading="lazy"></a>
+  </figure>
+  <p>카드는 총 클릭, 총 노출, 평균 클릭률(Avg. CTR)입니다. 오른쪽 위 기간을 바꾸면 최대 16개월까지 거슬러 볼 수 있습니다. 왼쪽 위 <strong>All</strong>을 누르면 보고서 범위를 고를 수 있습니다.</p>
+  <figure class="rv">
+    <a href="벤트릭스-대전-빙웹마스터-검색성과-유형필터.jpg" target="_blank" rel="noopener"><picture><source media="(max-width:700px)" srcset="벤트릭스-대전-빙웹마스터-검색성과-유형필터-m.jpg" width="440" height="360"><img src="벤트릭스-대전-빙웹마스터-검색성과-유형필터.jpg" width="768" height="400" alt="검색 성과의 유형 선택 목록. All, Web and Chat, News, Images, Video, Knowledge Panel, Crawl and Indexing" loading="lazy"></picture></a>
+  </figure>
+  <p><strong>Web and Chat</strong>은 일반 검색과 대화형 검색을 함께, Images와 Video는 이미지와 동영상 검색을, Knowledge Panel은 오른쪽 정보 상자 노출을 따로 보여 줍니다. 다만 빙 안내대로 검색어, 페이지, 기기, 국가별 표는 웹 검색에서 생긴 기록만 담습니다.</p>
+  <figure class="rv">
+    <a href="벤트릭스-대전-빙웹마스터-검색성과-검색어.jpg" target="_blank" rel="noopener"><picture><source media="(max-width:700px)" srcset="벤트릭스-대전-빙웹마스터-검색성과-검색어-m.jpg" width="477" height="764"><img src="벤트릭스-대전-빙웹마스터-검색성과-검색어.jpg" width="768" height="844" alt="검색 성과 검색어 표. 병원 이름 검색, 지역 피부과, 여드름 치료 잘하는 곳을 묻는 질문형 검색어, 레이저 시술 가격, 레이저 제모, 젠틀맥스프로 등 검색어별 클릭률과 평균 순위" loading="lazy"></picture></a>
+  </figure>
+  <p>검색어 표에서 눈여겨볼 줄이 있습니다. <mark>'○○ 여드름치료 잘하는 곳 어디야?'처럼 사람에게 묻듯 쓴 질문이 그대로 검색어로 잡혔습니다.</mark> AI에게 묻는 말투 그대로 검색하는 손님이 있다는 뜻입니다. 이 질문에서 홈페이지의 평균 순위는 6위권이었습니다. 질문에 바로 답하는 문단과 FAQ를 시술 페이지에 넣으면 순위와 클릭을 함께 끌어올릴 여지가 큰 자리입니다.</p>
+  <p>병원 이름이 들어간 검색어는 클릭률이 높고 평균 순위가 대부분 2~3위권입니다. 이름 검색은 이미 병원을 아는 분이고, 지역과 시술 검색은 홈페이지가 새로 데려온 분이니 둘을 나눠 매달 비교하세요.</p>
+  <p>같은 검색어가 구글에서는 몇 위인지 나란히 놓으면 어느 검색엔진부터 손볼지 분명해집니다. 구글 순위를 확인하는 방법은 <a href="/guide/google-rank-check/">구글 순위 체크 방법</a>에서 다룹니다.</p>
+
+  <h2 id="s7">7. 코파일럿 인용을 보여 주는 AI 성과 보고서</h2>
+  <p><mark>왼쪽 메뉴의 AI Performance가 마이크로소프트 코파일럿, 빙의 AI 요약, 일부 제휴 AI 서비스에서 우리 페이지가 출처로 인용된 횟수를 보여 주는 보고서입니다.</mark> 마이크로소프트는 2026년 2월 10일 이 보고서를 공개 미리보기로 열었습니다.</p>
+  <figure class="rv">
+    <a href="벤트릭스-대전-빙웹마스터-AI성과-인용추이.jpg" target="_blank" rel="noopener"><img src="벤트릭스-대전-빙웹마스터-AI성과-인용추이.jpg" width="768" height="570" alt="AI Performance 3개월 화면. Citation sources Microsoft Copilots and Partners, Total Citations와 Avg. Cited Pages 카드, 7월 말부터 9월 말까지 일별 인용 그래프" loading="lazy"></a>
+  </figure>
+  <p>카드 두 개의 뜻은 이렇습니다.</p>
+  <ul>
+    <li><strong>Total Citations</strong>: 기간 동안 AI 답변에 우리 사이트가 출처로 표시된 횟수</li>
+    <li><strong>Avg. Cited Pages</strong>: 하루 평균 몇 개의 서로 다른 페이지가 인용됐는지</li>
+  </ul>
+  <p>위 피부과 홈페이지는 7월 말부터 9월 말까지 두 달 동안 인용이 이어졌고, 9월 초와 9월 중순에 인용이 몰렸습니다. 마이크로소프트는 이 숫자가 <strong>인용 빈도</strong>일 뿐 순위나 답변 안의 위치를 뜻하지는 않는다고 밝혔습니다.</p>
+  <figure class="rv">
+    <a href="벤트릭스-대전-빙웹마스터-AI성과-인용페이지.jpg" target="_blank" rel="noopener"><picture><source media="(max-width:700px)" srcset="벤트릭스-대전-빙웹마스터-AI성과-인용페이지-m.jpg" width="460" height="694"><img src="벤트릭스-대전-빙웹마스터-AI성과-인용페이지.jpg" width="768" height="844" alt="AI Performance 페이지 탭. 인용이 많은 순서로 레이저 시술 페이지, 홈, 오시는 길(location), 칼럼 게시물, 피부 시술 페이지, 문신 제거 페이지" loading="lazy"></picture></a>
+  </figure>
+  <p>Pages 탭이 핵심입니다. AI가 어떤 페이지를 근거로 썼는지가 나옵니다. 이 병원은 <strong>레이저 시술 소개 페이지가 인용 횟수 맨 위였고, 홈과 오시는 길 페이지가 뒤를 이었습니다.</strong> 시술을 묻는 질문에는 시술 설명을, 어디 있는지 묻는 질문에는 위치 안내를 근거로 쓴다는 뜻입니다. 시술마다 원리, 시간, 회복 기간을 정확히 적은 페이지가 따로 있어야 AI가 인용할 거리가 생깁니다.</p>
+  <p>Grounding Queries 탭은 AI가 우리 페이지를 찾을 때 쓴 검색 문구입니다. 빙은 이 표가 전체 활동의 표본이라고 밝혔고, 인용이 적은 사이트는 표가 비어 보일 수 있습니다.</p>
+  <p>2026년 들어 이 보고서에 기능이 계속 붙고 있습니다.</p>
+  <table>
+    <thead><tr><th>기능</th><th>공개</th><th>보여 주는 것</th></tr></thead>
+    <tbody>
+      <tr><td data-label="기능">Intents</td><td data-label="공개">2026.6</td><td data-label="보여 주는 것">인용을 부른 질문의 성격(정보, 상업, 사이트 찾기, 학습과 해결, 조사, 창작, 지역 등)</td></tr>
+      <tr><td data-label="기능">Topics</td><td data-label="공개">2026.6</td><td data-label="보여 주는 것">비슷한 질문을 주제로 묶은 묶음</td></tr>
+      <tr><td data-label="기능">Citation Share</td><td data-label="공개">2026.6</td><td data-label="보여 주는 것">한 질문의 전체 인용 가운데 우리 사이트 비율</td></tr>
+      <tr><td data-label="기능">Compare</td><td data-label="공개">2026.6</td><td data-label="보여 주는 것">지난 기간과 겹쳐 비교</td></tr>
+      <tr><td data-label="기능">Topics Portfolio(베타)</td><td data-label="공개">2026.10.13</td><td data-label="보여 주는 것">주제별 수요 크기, 경쟁 사이트 수, 우리가 아직 인용되지 않은 기회 질문</td></tr>
+    </tbody>
+  </table>
+  <p>Topics Portfolio는 데이터가 충분히 쌓인 사이트에만 Citations &amp; Pages 옆에 탭으로 나타납니다. 다른 사이트는 인용되는데 우리는 빠진 질문을 바로 보여 주니, 다음 칼럼 주제를 고를 때 가장 먼저 열 화면입니다. AI 답변에 인용될 근거를 갖추는 방법은 <a href="/guide/geo-aeo/">GEO·AEO 가이드</a>에 정리했습니다. 진단부터 실행, 월간 실측까지 벤트릭스가 맡는 범위는 <a href="/services/geo-consulting/">GEO 컨설팅</a> 페이지에 있습니다.</p>
+
+  <h2 id="s8">8. 사이트 스캔, 키워드 조사, 백링크, robots.txt 검사</h2>
+  <p>서치콘솔보다 한 걸음 더 들어가 보는 도구가 네 가지 있습니다. 모두 무료입니다.</p>
+  <figure class="rv">
+    <a href="벤트릭스-대전-빙웹마스터-사이트스캔-결과.jpg" target="_blank" rel="noopener"><picture><source media="(max-width:700px)" srcset="벤트릭스-대전-빙웹마스터-사이트스캔-결과-m.jpg" width="420" height="664"><img src="벤트릭스-대전-빙웹마스터-사이트스캔-결과.jpg" width="768" height="800" alt="Site Scan 상세 화면. 7월 27일 첫 스캔 완료, 검사한 페이지 100, 오류 2, 경고 84, 문제 목록 robots.txt 차단, 이미지 alt 누락, HTML 크기 과다, h1 태그 여러 개, h1 태그 없음" loading="lazy"></picture></a>
+  </figure>
+  <p><strong>Site Scan</strong>은 Start new scan을 누르면 빙이 홈페이지를 직접 돌며 기술 문제를 찾아 줍니다. 위는 7월 27일에 처음 돌린 스캔입니다. 100쪽을 읽고 문제를 종류별로 나눠 페이지 수와 고치는 법(How to fix?)을 붙여 줬습니다. 저희는 이 목록을 첫 달 작업표로 씁니다. 고친 뒤 다시 스캔하면 줄어든 숫자로 바로 확인됩니다.</p>
+  <figure class="rv">
+    <a href="벤트릭스-대전-빙웹마스터-키워드조사-빙상위10.jpg" target="_blank" rel="noopener"><picture><source media="(max-width:700px)" srcset="벤트릭스-대전-빙웹마스터-키워드조사-빙상위10-m.jpg" width="480" height="480"><img src="벤트릭스-대전-빙웹마스터-키워드조사-빙상위10.jpg" width="768" height="605" alt="Keyword Research의 Top 10 url ranking on this keyword. '여드름 치료'로 빙 상위 10개 페이지인 나무위키, 네이버 블로그, 위키하우, 서울대학교병원, 서울아산병원 건강정보 등" loading="lazy"></picture></a>
+  </figure>
+  <p><strong>Keyword Research</strong>에 검색어를 넣으면 그 검색어로 빙 상위 10위에 든 페이지가 나옵니다. '여드름 치료'는 백과, 대학병원 건강정보, 피부과 전문의 블로그가 차지하고 있었습니다. 빙이 이 검색어에서 어떤 깊이의 글을 원하는지 보이니, 칼럼을 쓰기 전에 경쟁 글을 확인하는 용도로 씁니다. 검색어에 따라 빙 데이터가 부족하면 검색량 추이는 비어 나오기도 합니다.</p>
+  <figure class="rv">
+    <a href="벤트릭스-대전-빙웹마스터-백링크-요약.jpg" target="_blank" rel="noopener"><img src="벤트릭스-대전-빙웹마스터-백링크-요약.jpg" width="768" height="360" alt="Backlinks 화면. Backlinks For Your Site와 Backlinks To Any Site 탭, 참조 도메인 54, 참조 페이지 3.3K, 앵커 텍스트 15" loading="lazy"></a>
+  </figure>
+  <p><strong>Backlinks</strong>는 우리 홈페이지로 링크를 건 도메인과 페이지, 링크 문구를 보여 줍니다. 옆 탭 <strong>Backlinks To Any Site</strong>에 경쟁 병원 주소를 넣으면 그 병원이 어디서 링크를 받는지도 볼 수 있습니다. 3장의 '인바운드 링크 부족' 추천을 풀 실마리가 여기서 나옵니다.</p>
+  <figure class="rv">
+    <a href="벤트릭스-대전-빙웹마스터-robots검사-AI봇허용.jpg" target="_blank" rel="noopener"><picture><source media="(max-width:700px)" srcset="벤트릭스-대전-빙웹마스터-robots검사-AI봇허용-m.jpg" width="420" height="380"><img src="벤트릭스-대전-빙웹마스터-robots검사-AI봇허용.jpg" width="768" height="780" alt="robots.txt Tester 화면. Bingbot으로 URL 차단 여부 테스트, robots.txt 편집기에 GPTBot, ChatGPT-User, OAI-SearchBot, ClaudeBot 허용 규칙, 오류 0 경고 0" loading="lazy"></picture></a>
+  </figure>
+  <p><strong>robots.txt Tester</strong>는 우리 robots.txt가 빙 로봇(Bingbot)을 막고 있지 않은지 주소별로 시험합니다. 위 홈페이지는 가입, 로그인, 관리자 화면 같은 곳만 막고, GPTBot, OAI-SearchBot, ClaudeBot 같은 AI 크롤러는 허용해 두었습니다. 오류와 경고는 0입니다. <mark>AI 답변에 인용되고 싶다면 이 파일에서 AI 크롤러를 막고 있지 않은지부터 확인하세요.</mark> 빙도 robots.txt에 적힌 사이트 주인의 뜻을 따른다고 밝혔습니다.</p>
+
+  <h2 id="s9">9. 월 1회 점검 5단계</h2>
+  <p>저희는 관리 사이트마다 매달 같은 순서로 다섯 화면을 엽니다.</p>
+  <ol>
+    <li><strong>Search Performance</strong>: 3개월 클릭률과 평균 순위, 새로 생긴 질문형 검색어</li>
+    <li><strong>AI Performance</strong>: 인용 추이와 인용된 페이지, Topics Portfolio가 열렸다면 기회 질문</li>
+    <li><strong>Sitemaps</strong>: 사이트맵이 모두 Success이고 마지막 크롤이 최근인지</li>
+    <li><strong>URL Submission</strong>: 이번 달 새 글이 IndexNow나 제출 목록에 잡혔는지</li>
+    <li><strong>Site Scan과 Top Recommendations</strong>: 지난달보다 오류와 경고가 줄었는지</li>
+  </ol>
+  <p>여기에 구글 서치콘솔 다섯 화면과 구글 지도 순위 실측을 더해 <strong>매달 관리자 화면 원본으로 보고</strong>드립니다. 서치콘솔 쪽 점검 순서는 <a href="/guide/google-search-console/">구글 서치콘솔 사용법</a>에, 홈페이지 작업 범위는 <a href="/services/google-seo/">웹사이트 SEO 관리</a>에, AI 답변 쪽은 <a href="/services/ai-seo/">AI 검색 최적화</a>에 있습니다.</p>
+  <div class="ctaband rv">
+    <div class="t">우리 홈페이지의 빙, 코파일럿 노출 무료 진단</div>
+    <a href="/#contact">무료 진단 받기</a>
+  </div>
+  <p class="contact-line">전화 상담 <a href="tel:050219321026">0502-1932-1026</a> · <a href="https://open.kakao.com/o/soXPYcFi" target="_blank" rel="noopener">카카오톡 오픈채팅</a></p>
+
+  <h2 id="s10">10. 자주 묻는 질문</h2>
+  <div class="faq">
+    <details class="rv" open><summary><span>빙 웹마스터도구는 무료인가요?</span></summary><div class="a">네. 사이트 등록과 두 가지 성과 보고서, 사이트 점검, 경쟁 페이지와 링크 확인까지 비용 없이 씁니다. IndexNow도 마이크로소프트가 무료 공개 규약이라고 밝힌 방식입니다.</div></details>
+    <details class="rv"><summary><span>빙 웹마스터도구 바로가기 주소는 어디인가요?</span></summary><div class="a">공식 주소는 <a href="https://www.bing.com/webmasters" target="_blank" rel="noopener">www.bing.com/webmasters</a> 입니다. 접속해 로그인하면 등록한 사이트 목록이 나오고, 처음이라면 Add a site로 등록을 시작합니다. 빙 웹마스터 도구, Bing Webmaster Tools 모두 같은 서비스를 가리킵니다.</div></details>
+    <details class="rv"><summary><span>구글 서치콘솔에 등록했으면 빙은 따로 안 해도 되나요?</span></summary><div class="a">따로 등록해야 빙 쪽 데이터를 볼 수 있습니다. 다만 서치콘솔에 확인된 사이트라면 빙의 가져오기 기능으로 소유권 확인 없이 사이트맵까지 한 번에 옮겨지니, 실제로 드는 시간은 몇 분입니다.</div></details>
+    <details class="rv"><summary><span>빙에 알리면 네이버에도 반영되나요?</span></summary><div class="a">IndexNow 알림은 네이버를 포함한 참여 검색엔진에 함께 전달됩니다. 네이버 검색 결과에 실제로 나오는지는 네이버의 수집과 평가에 달려 있고, 네이버 서치어드바이저 등록은 따로 해 두는 것이 좋습니다. 등록 순서는 <a href="/guide/naver-search-advisor/">네이버 서치어드바이저 등록 방법</a>에 정리했습니다.</div></details>
+    <details class="rv"><summary><span>AI 성과 보고서의 인용은 어느 서비스 기준인가요?</span></summary><div class="a">세 곳의 합계입니다. 코파일럿, 빙 검색 결과 위에 뜨는 AI 요약, 그리고 마이크로소프트와 제휴한 일부 AI 서비스입니다. 화면 위 'Citation sources: Microsoft Copilots and Partners' 줄이 그 범위를 가리킵니다.</div></details>
+    <details class="rv"><summary><span>URL 제출 한도는 몇 건인가요?</span></summary><div class="a">사이트마다 다르고, URL Submission 창에 오늘 남은 한도가 나옵니다. 저희가 관리하는 사이트 가운데 오래 운영한 곳은 하루 1만 건까지 열려 있었고, 적은 곳은 하루 100건 수준이었습니다. 한도가 작다면 IndexNow를 함께 쓰세요.</div></details>
+    <details class="rv"><summary><span>AI 성과의 Grounding Queries 표가 비어 있어요. 오류인가요?</span></summary><div class="a">오류가 아닙니다. 빙은 이 표가 전체 인용 활동의 표본이라고 안내합니다. 인용 횟수가 적은 사이트는 페이지별 인용은 보이는데 검색 문구 표는 비어 있을 수 있습니다. 인용이 쌓이면 표와 Topics Portfolio 탭이 차례로 채워집니다.</div></details>
+  </div>
+
+  <p>빙 웹마스터도구는 코파일럿이 우리 홈페이지를 어떻게 읽고 인용하는지 직접 확인할 수 있는 공식 화면입니다. 등록은 한 번, 점검은 한 달에 한 번이면 됩니다. 구글 쪽 점검은 <a href="/guide/google-search-console/">구글 서치콘솔 사용법</a>에서, 지도 노출을 올리는 방법은 <a href="/guide/google-maps-ranking/">구글맵 상위노출 방법</a>에서 이어서 보실 수 있습니다.</p>
+
+  <p class="src">이 가이드는 Bing 웹마스터 블로그의 <a href="https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/" target="_blank" rel="noopener">Introducing AI Performance in Bing Webmaster Tools Public Preview</a>(2026.2.10), <a href="https://blogs.bing.com/search/2026/6/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare/" target="_blank" rel="noopener">New AI Visibility Insights in Bing Webmaster Tools</a>(2026.6.16), <a href="https://blogs.bing.com/webmaster/2026/10/introducing-topics-portfolio-beta-in-ai-performance/" target="_blank" rel="noopener">Introducing Topics Portfolio (Beta) in AI Performance</a>(2026.10.13), <a href="https://blogs.bing.com/webmaster/2025/6/Start-Using-Bing-Webmaster-Tools-to-Improve-Your-Site-Visibility/" target="_blank" rel="noopener">Start Using Bing Webmaster Tools to Improve Your Site Visibility</a>(2025.6.17), Bing 웹마스터 도구 도움말 <a href="https://www.bing.com/webmasters/help/add-and-verify-site-12184f8b" target="_blank" rel="noopener">Add and Verify site</a>, <a href="https://www.indexnow.org/" target="_blank" rel="noopener">IndexNow.org</a>와 <a href="https://www.indexnow.org/documentation" target="_blank" rel="noopener">IndexNow 문서</a>, <a href="https://www.bing.com/indexnow" target="_blank" rel="noopener">Bing IndexNow</a> 안내와 벤트릭스가 관리해 온 홈페이지의 빙 웹마스터도구 화면(2026.10.17)을 근거로 작성했습니다.</p>
+</article>
+</main>
+
+
+<footer>
+  <div class="wrap">
+    <div class="fg">
+      <div><a class="logo" href="/"><img src="/assets/v-mark.svg" alt="" width="40" height="40" loading="lazy">VENTRIX</a><p>구글 지도 · 검색 · AI 답변 상위노출 관리. 현재 검색 데이터를 분석해 찾아지는 브랜드로 전환합니다.</p></div>
+      <nav aria-label="서비스"><h4>서비스</h4><a href="/services/google-maps-seo/">구글지도 상위노출</a><a href="/services/google-business-profile/">구글 지도 등록 대행</a><a href="/services/google-seo/">구글 SEO 대행</a><a href="/services/ai-seo/">AI 검색 최적화</a><a href="/services/geo-consulting/">GEO 컨설팅</a><a href="/services/hospital-marketing/">병원 마케팅</a></nav>
+      <nav aria-label="가이드"><h4>가이드</h4><a href="/guide/">가이드 전체</a><a href="/guide/google-top-ranking/">구글 상위노출 방법</a><a href="/guide/google-maps-ranking/">구글맵 상위노출 방법</a><a href="/guide/google-seo/">구글 SEO 최적화 방법</a><a href="/guide/geo-aeo/">GEO · AEO 가이드</a><a href="/guide/google-reviews/">구글리뷰 쓰는 법</a><a href="/guide/google-business-profile/">구글 비즈니스 프로필 등록 방법</a><a href="/guide/seo-agency/">SEO 대행사 고르는 법</a><a href="/guide/geo-agency/">GEO 업체 고르는 법</a><a href="/guide/google-search-console/">구글 서치콘솔 사용법</a><a href="/guide/bing-webmaster-tools/">빙 웹마스터도구 사용법</a><a href="/guide/naver-search-advisor/">네이버 서치어드바이저 등록 방법</a><a href="/guide/aeo/">AEO 뜻과 최적화 방법</a></nav>
+      <nav aria-label="회사"><h4>회사</h4><a href="/about/">회사소개</a><a href="/#result">관리 성과</a><a href="/#contact">문의하기</a><a href='/privacy'>개인정보처리방침</a></nav>
+    </div>
+    <div class="fnote"><b>상호</b> 벤트릭스 · <b>대표</b> 이규엽 · <b>사업자등록번호</b> 182-03-03289 · <b>주소</b> 대전광역시 서구 월평북로 85, 419-1호<br><b>전화</b> 0502-1932-1026 · <b>이메일</b> aaronlee@ventrix.kr<br>이 페이지의 성과 표현은 표시광고법의 실증 원칙에 따라 원본 자료를 보유하고 있습니다.<br>© 2026 VENTRIX. All rights reserved.</div>
+  </div>
+</footer>
+<script src="/assets/v23.js?v=20260924r" defer></script>
+<script src="/assets/track.js?v=20261013" defer></script>
+</body>
+</html>

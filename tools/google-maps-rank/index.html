@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>구글 지도 순위 조회 무료 진단 | 벤트릭스</title>
+<meta name="description" content="상호와 검색어를 넣으면 매장 주변 25개 지점에서 손님이 보는 구글 지도 화면 그대로 순위를 재 드립니다. 평균 순위, 지점별 순위, 앞선 경쟁 매장 3곳을 무료로 보여 드립니다.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="벤트릭스">
+<meta property="og:title" content="구글 지도 순위 조회 무료 진단 | 벤트릭스">
+<meta property="og:description" content="상호와 검색어를 넣으면 매장 주변 25개 지점에서 손님이 보는 구글 지도 화면 그대로 순위를 재 드립니다.">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://ventrix.kr/tools/google-maps-rank/">
+<meta property="og:image" content="https://ventrix.kr/assets/og-v23.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://ventrix.kr/tools/google-maps-rank/">
+<meta name="theme-color" content="#0d1b33">
+<link rel="icon" href="/assets/favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-48.png?v=2" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2">
+<link rel="stylesheet" href="/assets/site.css?v=20260924p">
+<link rel="preload" href="/assets/fonts/fonts.css?v=20260725b" as="style">
+<link rel="stylesheet" href="/assets/fonts/fonts.css?v=20260725b" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="/assets/fonts/fonts.css?v=20260725b"></noscript>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SE8M8NCDX7"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-SE8M8NCDX7');
+</script>
+<link rel="stylesheet" href="/assets/v23.css?v=20260924r">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"구글 지도 순위 조회 무료 진단","url":"https://ventrix.kr/tools/google-maps-rank/","applicationCategory":"BusinessApplication","operatingSystem":"Web","inLanguage":"ko","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"provider":{"@type":"Organization","name":"벤트릭스","url":"https://ventrix.kr/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"구글 지도 순위 조회는 무료인가요?","acceptedAnswer":{"@type":"Answer","text":"무료입니다. 가입이나 연락처 입력 없이 상호와 검색어만 넣으시면 됩니다."}},{"@type":"Question","name":"결과는 언제 나오나요?","acceptedAnswer":{"@type":"Answer","text":"보통 2시간 안에 나옵니다. 밤 10시 뒤에 신청하시면 다음 날 오전에 열립니다. 결과 주소는 신청하자마자 화면에 나오니 복사해 두시면 됩니다."}},{"@type":"Question","name":"내 휴대폰으로 검색한 순위와 왜 다른가요?","acceptedAnswer":{"@type":"Answer","text":"구글 지도는 검색하는 사람이 서 있는 자리에 따라 목록이 달라집니다. 매장 앞에서는 높게 나와도 몇백 미터만 떨어지면 20위 밖으로 밀릴 수 있어서, 매장 주변 25개 지점에서 따로 잽니다."}},{"@type":"Question","name":"광고로 뜬 매장도 순위에 넣나요?","acceptedAnswer":{"@type":"Answer","text":"넣지 않습니다. 광고 칸은 빼고 손님이 보는 일반 목록에서 몇 번째인지만 셉니다."}},{"@type":"Question","name":"경쟁 매장 순위도 조회할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"상호 칸에 그 매장 이름을 넣으시면 같은 방식으로 잽니다. 결과에는 같은 검색어에서 앞선 매장 3곳도 함께 나옵니다."}},{"@type":"Question","name":"순위를 올리려면 무엇부터 해야 하나요?","acceptedAnswer":{"@type":"Answer","text":"앞선 매장과 프로필을 나란히 놓고 빠진 칸부터 채우는 것이 먼저입니다. 순서는 구글맵 상위노출 방법에 정리해 두었고, 49개 지점 순위와 프로필 비교를 담은 진단 보고서는 카카오톡으로 무료로 보내 드립니다."}}]}</script>
+<style>
+.tool{max-width:760px;margin:0 auto;padding:96px 20px 80px}
+.tool h1{font-size:clamp(28px,5vw,40px);line-height:1.25;margin:0 0 14px;letter-spacing:-.02em}
+.tool .lead{color:var(--mut);font-size:17px;line-height:1.7;margin:0 0 30px}
+.box{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:0 18px 44px rgba(18,21,28,.06)}
+.box label{display:block;font-weight:700;font-size:15px;margin:0 0 8px}
+.box input{width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;margin:0 0 18px;background:#fbfcfd}
+.box input:focus{outline:2px solid var(--blue);border-color:transparent}
+.box .hint{font-size:13.5px;color:var(--mut);margin:-10px 0 18px}
+.go{width:100%;border:0;border-radius:999px;background:var(--blue);color:#fff;font:inherit;font-weight:700;font-size:17px;padding:16px;cursor:pointer}
+.note{font-size:13px;color:var(--mut);text-align:center;margin:12px 0 0}
+.done{margin-top:20px;background:#f0f6ff;border:1px solid rgba(37,99,235,.2);border-radius:18px;padding:22px}
+.done b{font-size:18px}.done p{margin:8px 0 14px;line-height:1.7}
+.link{display:flex;gap:8px}.link input{flex:1;min-width:0;font:inherit;font-size:14px;padding:12px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.link button{border:0;border-radius:10px;background:#0f172a;color:#fff;font:inherit;font-weight:700;padding:0 16px;cursor:pointer;white-space:nowrap}
+.open{display:inline-block;margin-top:12px;color:var(--blue);font-weight:700}
+#res{margin-top:40px}
+.tag{display:inline-block;font-size:12.5px;font-weight:700;color:var(--blue);background:rgba(37,99,235,.08);border-radius:999px;padding:5px 12px;margin:0 0 12px}
+.kpi{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 20px}
+.kpi div{background:#f6f8fb;border-radius:14px;padding:16px 10px;text-align:center}
+.kpi b{display:block;font-size:26px;letter-spacing:-.02em}
+.kpi span{font-size:13px;color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;max-width:340px;margin:6px auto 8px}
+.grid i{font-style:normal;aspect-ratio:1;border-radius:14px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:16px;color:#fff;border-radius:10px}
+.g1{background:#16a34a}.g2{background:#84cc16}.g3{background:#f59e0b}.g4{background:#ef4444}.g0{background:#9ca3af;font-size:14px!important}
+.cap{font-size:13px;color:var(--mut);text-align:center;margin:0 0 22px}
+.rk{width:100%;border-collapse:collapse;font-size:15px;margin:0 0 22px}
+.rk th,.rk td{padding:11px 8px;border-bottom:1px solid var(--line);text-align:left}
+.rk th{font-size:13px;color:var(--mut);font-weight:600}
+.rk tr.me td{font-weight:700;color:var(--blue)}
+.cta{background:#0f172a;color:#fff;border-radius:18px;padding:22px;text-align:center}
+.cta p{margin:0 0 14px;line-height:1.6}
+.cta a{display:inline-block;background:#fee500;color:#191919;font-weight:700;border-radius:999px;padding:13px 26px;text-decoration:none}
+.how{margin-top:56px}
+.how h2{font-size:22px;margin:0 0 12px}
+.how p{line-height:1.8;margin:0 0 14px}
+.how a{color:var(--blue);font-weight:600}
+.faq{margin-top:48px}
+.faq h2{font-size:22px;margin:0 0 12px}
+.faq p{line-height:1.8;margin:0 0 14px}
+.faq details{border-top:1px solid #e5e7eb;padding:14px 0}
+.faq details:last-of-type{border-bottom:1px solid #e5e7eb}
+.faq summary{font-weight:700;cursor:pointer;line-height:1.6}
+.faq details p{margin:10px 0 0}
+.faq a{color:var(--blue);font-weight:600}
+@media(max-width:560px){.box{padding:20px}.kpi b{font-size:22px}}
+</style>
+</head>
+<body>
+
+<nav class="top" id="nav" aria-label="주요 메뉴">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="벤트릭스 홈으로"><img src="/assets/v-mark.svg" alt="" width="40" height="40">VENTRIX</a>
+    <ul>
+      <li><a href="/about/">회사소개</a></li>
+      <li><a href="/services/google-maps-seo/">지도 상위노출</a></li>
+      <li><a href="/services/google-seo/">SEO 대행</a></li>
+      <li><a href="/services/ai-seo/">AI 최적화</a></li>
+      <li><a href="/services/geo-consulting/">GEO 컨설팅</a></li><li><a href="/services/hospital-marketing/">병원 마케팅</a></li>
+      <li><a href="/#result">성과</a></li>
+      <li><a href="/guide/">가이드</a></li>
+    </ul>
+    <div class="nbtn">
+      <a class="pill p2" href="https://open.kakao.com/o/soXPYcFi" target="_blank" rel="noopener">카카오톡 상담</a>
+      <a class="pill p1" href="/#contact">무료 진단 받기</a>
+    </div>
+    <button class="burger" id="burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mnav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</nav>
+<div class="mnav" id="mnav">
+  <a href="/about/">회사소개</a><a href="/services/google-maps-seo/">구글지도 상위노출</a><a href="/services/google-seo/">구글 SEO 대행</a><a href="/services/ai-seo/">AI 검색 최적화</a><a href="/services/geo-consulting/">GEO 컨설팅</a><a href="/services/hospital-marketing/">병원 마케팅</a><a href="/#result">성과</a><a href="/guide/">가이드</a>
+  <a class="pill p2" href="https://open.kakao.com/o/soXPYcFi" target="_blank" rel="noopener">카카오톡 상담</a>
+  <a class="pill p1" href="/#contact">무료 진단 받기</a>
+</div>
+<main class="tool" id="content">
+  <h1>구글 지도 순위 조회 무료 진단</h1>
+  <p class="lead">상호와 손님이 칠 검색어를 넣어 주시면 매장 주변 25개 지점에서 구글 지도 순위를 재 드립니다. 평균 순위, 지점별 순위, 앞선 경쟁 매장 3곳을 한 화면으로 보여 드리며, 가입이나 연락처 입력은 받지 않습니다.</p>
+
+  <form class='box' id='f' method='POST' name='maps-rank' onsubmit='return go(event)'>
+    <input type="hidden" name="form-name" value="maps-rank">
+    <input type="hidden" name="rid" id="rid">
+    <p hidden><label>비워 두세요 <input name="bot-field"></label></p>
+    <label for="biz">상호</label>
+    <input id="biz" name="biz" required maxlength="40" placeholder="구글 지도에 나오는 이름 그대로" autocomplete="organization">
+    <label for="area">지역(선택)</label>
+    <input id="area" name="area" maxlength="40" placeholder="지점이 여러 곳이면 동네 이름(예: 성수동)">
+    <label for="kw">검색어</label>
+    <input id="kw" name="kw" required maxlength="40" placeholder="예: 동네 이름과 업종(성수 카페)">
+    <p class="hint">손님이 지도에서 실제로 치는 말 하나를 넣어 주세요.</p>
+    <button class="go" type="submit">순위 재기 신청</button>
+    <p class="note">손님 휴대폰과 같은 구글 지도 화면에서 직접 재기 때문에 결과는 보통 2시간 안에 나옵니다.</p>
+  </form>
+
+  <div class="done" id="done" aria-live="polite" hidden>
+    <b>신청을 받았습니다.</b>
+    <p>아래 주소에서 결과가 열립니다. 보통 2시간 안에 준비되고, 밤 10시 뒤 신청은 다음 날 오전에 열립니다.</p>
+    <div class="link"><input id="rlink" readonly aria-label="결과 주소"><button type="button" onclick="cp()">주소 복사</button></div>
+    <a class="open" id="ropen" href="#">결과 화면 열기</a>
+  </div>
+
+  <div id="res">
+    <span class="tag">예시 결과 · 어니언 성수점, 「성수 카페」 실제 측정값(2026.11.17)</span>
+    <div class="kpi">
+      <div><b>12.9위</b><span>평균 순위(뜬 지점)</span></div>
+      <div><b>0%</b><span>3위 안 비율</span></div>
+      <div><b>8/25</b><span>20위 안에 뜬 지점</span></div>
+    </div>
+    <div class="grid">
+      <i class="g0">밖</i><i class="g0">밖</i><i class="g0">밖</i><i class="g4">19</i><i class="g3">10</i>
+      <i class="g0">밖</i><i class="g4">19</i><i class="g4">17</i><i class="g4">13</i><i class="g2">6</i>
+      <i class="g0">밖</i><i class="g0">밖</i><i class="g0">밖</i><i class="g0">밖</i><i class="g3">9</i>
+      <i class="g0">밖</i><i class="g0">밖</i><i class="g0">밖</i><i class="g0">밖</i><i class="g3">10</i>
+      <i class="g0">밖</i><i class="g0">밖</i><i class="g0">밖</i><i class="g0">밖</i><i class="g0">밖</i>
+    </div>
+    <p class="cap">가운데가 매장 위치, 칸 사이는 약 500m입니다. 숫자는 그 자리에서 검색했을 때의 순위이고, 「밖」은 20위 밖입니다.</p>
+    <table class="rk">
+      <thead><tr><th>같은 검색어에서 앞선 매장</th><th>평균 순위(뜬 지점)</th></tr></thead>
+      <tbody>
+        <tr><td>성수율 카페</td><td>5.1위 (19/25)</td></tr>
+        <tr><td>와이덴 성수</td><td>5.8위 (18/25)</td></tr>
+        <tr><td>우스블랑</td><td>6.7위 (18/25)</td></tr>
+        <tr class="me"><td>어니언 성수점</td><td>12.9위 (8/25)</td></tr>
+      </tbody>
+    </table>
+    <div class="cta">
+      <p>앞선 매장과 무엇이 다른지, 49개 지점 순위와 프로필 비교를 담은 진단 보고서를 무료로 보내 드립니다.</p>
+      <a href="https://open.kakao.com/o/soXPYcFi" target="_blank" rel="noopener">카카오톡으로 49개 지점 진단 보고서 받기</a>
+    </div>
+  </div>
+
+  <div class="how">
+    <h2>어떻게 재나요</h2>
+    <p>입력하신 상호를 구글 지도에서 찾아 매장 위치를 잡은 뒤, 가운데를 포함한 25개 지점에서 같은 검색어로 손님이 보는 지도 목록을 그대로 읽어 우리 매장이 몇 번째에 나오는지 셉니다. 광고 칸은 순위에서 뺍니다.</p>
+    <p>장소 데이터 API로 바로 계산하는 방식은 손님 화면과 순위가 크게 달라질 수 있어 쓰지 않습니다. 벤트릭스가 관리 매장 보고서에 쓰는 측정 방식과 같습니다.</p>
+    <p>직접 재는 방법과 결과를 읽는 법은 <a href="/guide/google-maps-rank-check/">구글 지도 순위 체크 방법</a>에 정리해 두었습니다.</p>
+  </div>
+  <div class="faq">
+    <h2>구글 지도 순위, 왜 25개 지점에서 따로 재나요</h2>
+    <p>구글 지도는 손님이 검색하는 자리에서 가까운 매장을 먼저 보여 줍니다. 그래서 같은 매장, 같은 검색어라도 손님이 어디에 서 있느냐에 따라 순위가 달라집니다.</p>
+    <p>위 예시의 어니언 성수점은 「성수 카페」로 매장 동쪽 한 지점에서는 6위였지만, 25개 지점 가운데 17곳에서는 20위 안에 들지 못했습니다. 매장 앞에서 한 번 검색해 본 순위만으로는 이런 차이가 보이지 않아, 주변을 격자로 나눠 지점마다 따로 잽니다.</p>
+  </div>
+  <div class="faq">
+    <h2>구글 지도 순위 조회 자주 묻는 질문</h2>
+    <details><summary>구글 지도 순위 조회는 무료인가요?</summary><p>무료입니다. 가입이나 연락처 입력 없이 상호와 검색어만 넣으시면 됩니다.</p></details>
+    <details><summary>결과는 언제 나오나요?</summary><p>보통 2시간 안에 나옵니다. 밤 10시 뒤에 신청하시면 다음 날 오전에 열립니다. 결과 주소는 신청하자마자 화면에 나오니 복사해 두시면 됩니다.</p></details>
+    <details><summary>내 휴대폰으로 검색한 순위와 왜 다른가요?</summary><p>구글 지도는 검색하는 사람이 서 있는 자리에 따라 목록이 달라집니다. 매장 앞에서는 높게 나와도 몇백 미터만 떨어지면 20위 밖으로 밀릴 수 있어서, 매장 주변 25개 지점에서 따로 잽니다.</p></details>
+    <details><summary>광고로 뜬 매장도 순위에 넣나요?</summary><p>넣지 않습니다. 광고 칸은 빼고 손님이 보는 일반 목록에서 몇 번째인지만 셉니다.</p></details>
+    <details><summary>경쟁 매장 순위도 조회할 수 있나요?</summary><p>상호 칸에 그 매장 이름을 넣으시면 같은 방식으로 잽니다. 결과에는 같은 검색어에서 앞선 매장 3곳도 함께 나옵니다.</p></details>
+    <details><summary>순위를 올리려면 무엇부터 해야 하나요?</summary><p>앞선 매장과 프로필을 나란히 놓고 빠진 칸부터 채우는 것이 먼저입니다. 순서는 <a href="/guide/google-maps-ranking/">구글맵 상위노출 방법</a>에 정리해 두었고, 49개 지점 순위와 프로필 비교를 담은 진단 보고서는 <a href="https://open.kakao.com/o/soXPYcFi" target="_blank" rel="noopener">카카오톡</a>으로 무료로 보내 드립니다.</p></details>
+  </div>
+</main>
+<script>
+function $(i){return document.getElementById(i)}
+var R='/tools/google-maps-rank/r/?id=';
+function rid(){var c='abcdefghijkmnpqrstuvwxyz23456789',a=new Uint32Array(8),s='';crypto.getRandomValues(a);for(var i=0;i<8;i++)s+=c[a[i]%c.length];return s}
+function show(id){var u=location.origin+R+id;$('rlink').value=u;$('ropen').href=R+id;$('done').hidden=false;$('done').scrollIntoView({behavior:'smooth'})}
+function cp(){var i=$('rlink');i.select();(navigator.clipboard?navigator.clipboard.writeText(i.value):Promise.resolve(document.execCommand('copy'))).then(function(){var b=document.querySelector('.link button');b.textContent='복사됨';setTimeout(function(){b.textContent='주소 복사'},1500)})}
+function go(e){
+  e.preventDefault();var f=$('f'),btn=f.querySelector('.go');
+  if(!$('biz').value.trim()||!$('kw').value.trim())return false;
+  var id=rid();$('rid').value=id;btn.disabled=true;btn.textContent='신청하는 중입니다';
+  fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()})
+  .then(function(r){if(!r.ok)throw 0;try{localStorage.setItem('vx-maps-rank',id)}catch(x){}show(id);f.reset()})
+  .catch(function(){btn.textContent='잠시 뒤 다시 눌러 주세요'})
+  .then(function(){btn.disabled=false;setTimeout(function(){btn.textContent='순위 재기 신청'},2500)});
+  return false;
+}
+try{var q=new URLSearchParams(location.search);['biz','kw','area'].forEach(function(k){var v=(q.get(k)||'').slice(0,40);if(v)$(k).value=v});if(q.get('vs')&&q.get('biz')){var m=document.createElement('p');m.className='hint';m.textContent='비교할 매장 이름과 검색어가 채워졌습니다. 신청하시면 이 매장의 결과 주소가 아래에 따로 나옵니다.';$('f').insertBefore(m,$('f').querySelector('.go'))}}catch(x){}
+try{var last=localStorage.getItem('vx-maps-rank');if(last){var n=document.createElement('p');n.className='note';n.innerHTML='지난번 신청 결과는 <a href="'+R+last+'">여기</a>에서 보실 수 있습니다.';$('f').appendChild(n)}}catch(x){}
+</script>
+<footer>
+  <div class="wrap">
+    <div class="fg">
+      <div><a class="logo" href="/"><img src="/assets/v-mark.svg" alt="" width="40" height="40" loading="lazy">VENTRIX</a><p>구글 지도 · 검색 · AI 답변 상위노출 관리. 현재 검색 데이터를 분석해 찾아지는 브랜드로 전환합니다.</p></div>
+      <nav aria-label="서비스"><h4>서비스</h4><a href="/services/google-maps-seo/">구글지도 상위노출</a><a href="/services/google-business-profile/">구글 지도 등록 대행</a><a href="/services/google-seo/">구글 SEO 대행</a><a href="/services/ai-seo/">AI 검색 최적화</a><a href="/services/geo-consulting/">GEO 컨설팅</a><a href="/services/hospital-marketing/">병원 마케팅</a></nav>
+      <nav aria-label="가이드"><h4>가이드</h4><a href="/guide/">가이드 전체</a><a href="/guide/google-top-ranking/">구글 상위노출 방법</a><a href="/guide/google-maps-ranking/">구글맵 상위노출 방법</a><a href="/guide/google-seo/">구글 SEO 최적화 방법</a><a href="/guide/geo-aeo/">GEO · AEO 가이드</a><a href="/guide/google-reviews/">구글리뷰 쓰는 법</a><a href="/guide/google-business-profile/">구글 비즈니스 프로필 등록 방법</a><a href="/guide/seo-agency/">SEO 대행사 고르는 법</a><a href="/guide/geo-agency/">GEO 업체 고르는 법</a><a href="/guide/google-search-console/">구글 서치콘솔 사용법</a><a href="/guide/bing-webmaster-tools/">빙 웹마스터도구 사용법</a><a href="/guide/naver-search-advisor/">네이버 서치어드바이저 등록 방법</a><a href="/guide/aeo/">AEO 뜻과 최적화 방법</a></nav>
+      <nav aria-label="회사"><h4>회사</h4><a href="/about/">회사소개</a><a href="/#result">관리 성과</a><a href="/#contact">문의하기</a><a href='https://ventrix.kr/privacy'>개인정보처리방침</a></nav>
+    </div>
+    <div class="fnote"><b>상호</b> 벤트릭스 · <b>대표</b> 이규엽 · <b>사업자등록번호</b> 182-03-03289 · <b>주소</b> 대전광역시 서구 월평북로 85, 419-1호<br><b>전화</b> 0502-1932-1026 · <b>이메일</b> aaronlee@ventrix.kr<br>이 페이지의 성과 표현은 표시광고법의 실증 원칙에 따라 원본 자료를 보유하고 있습니다.<br>© 2026 VENTRIX. All rights reserved.</div>
+  </div>
+</footer>
+<script src="/assets/v23.js?v=20260924r" defer></script>
+<script src="/assets/track.js?v=20261013" defer></script>
+</body>
+</html>

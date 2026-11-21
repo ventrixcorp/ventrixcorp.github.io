@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>구글 지도 순위 진단 결과 | 벤트릭스</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0d1b33">
+<link rel="icon" href="/assets/favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-48.png?v=2" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2">
+<link rel="stylesheet" href="/assets/site.css?v=20260924p">
+<link rel="preload" href="/assets/fonts/fonts.css?v=20260725b" as="style">
+<link rel="stylesheet" href="/assets/fonts/fonts.css?v=20260725b" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="/assets/fonts/fonts.css?v=20260725b"></noscript>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SE8M8NCDX7"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-SE8M8NCDX7');
+</script>
+<link rel="stylesheet" href="/assets/v23.css?v=20260924r">
+<style>
+.tool{max-width:760px;margin:0 auto;padding:96px 20px 80px}
+.tool h1{font-size:clamp(28px,5vw,40px);line-height:1.25;margin:0 0 14px;letter-spacing:-.02em}
+.tool .lead{color:var(--mut);font-size:17px;line-height:1.7;margin:0 0 30px}
+.box{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:0 18px 44px rgba(18,21,28,.06)}
+.box label{display:block;font-weight:700;font-size:15px;margin:0 0 8px}
+.box input{width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;margin:0 0 18px;background:#fbfcfd}
+.box input:focus{outline:2px solid var(--blue);border-color:transparent}
+.box .hint{font-size:13.5px;color:var(--mut);margin:-10px 0 18px}
+.go{width:100%;border:0;border-radius:999px;background:var(--blue);color:#fff;font:inherit;font-weight:700;font-size:17px;padding:16px;cursor:pointer}
+.note{font-size:13px;color:var(--mut);text-align:center;margin:12px 0 0}
+.done{margin-top:20px;background:#f0f6ff;border:1px solid rgba(37,99,235,.2);border-radius:18px;padding:22px}
+.done b{font-size:18px}.done p{margin:8px 0 14px;line-height:1.7}
+.link{display:flex;gap:8px}.link input{flex:1;min-width:0;font:inherit;font-size:14px;padding:12px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.link button{border:0;border-radius:10px;background:#0f172a;color:#fff;font:inherit;font-weight:700;padding:0 16px;cursor:pointer;white-space:nowrap}
+.open{display:inline-block;margin-top:12px;color:var(--blue);font-weight:700}
+#res{margin-top:40px}
+.tag{display:inline-block;font-size:12.5px;font-weight:700;color:var(--blue);background:rgba(37,99,235,.08);border-radius:999px;padding:5px 12px;margin:0 0 12px}
+.kpi{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 20px}
+.kpi div{background:#f6f8fb;border-radius:14px;padding:16px 10px;text-align:center}
+.kpi b{display:block;font-size:26px;letter-spacing:-.02em}
+.kpi span{font-size:13px;color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;max-width:340px;margin:6px auto 8px}
+.grid i{font-style:normal;aspect-ratio:1;border-radius:14px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:16px;color:#fff;border-radius:10px}
+.g1{background:#16a34a}.g2{background:#84cc16}.g3{background:#f59e0b}.g4{background:#ef4444}.g0{background:#9ca3af;font-size:14px!important}
+.cap{font-size:13px;color:var(--mut);text-align:center;margin:0 0 22px}
+.rk{width:100%;border-collapse:collapse;font-size:15px;margin:0 0 22px}
+.rk th,.rk td{padding:11px 8px;border-bottom:1px solid var(--line);text-align:left}
+.rk th{font-size:13px;color:var(--mut);font-weight:600}
+.rk tr.me td{font-weight:700;color:var(--blue)}
+.cta{background:#0f172a;color:#fff;border-radius:18px;padding:22px;text-align:center}
+.cta p{margin:0 0 14px;line-height:1.6}
+.cta a{display:inline-block;background:#fee500;color:#191919;font-weight:700;border-radius:999px;padding:13px 26px;text-decoration:none}
+.how{margin-top:56px}
+.how h2{font-size:22px;margin:0 0 12px}
+.how p{line-height:1.8;margin:0 0 14px}
+.how a{color:var(--blue);font-weight:600}
+@media(max-width:560px){.box{padding:20px}.kpi b{font-size:22px}}
+.wait{background:#f6f8fb;border-radius:18px;padding:26px;line-height:1.8}
+.wait b{font-size:18px}
+#res{margin-top:8px}
+.back{display:inline-block;margin-top:22px;color:var(--blue);font-weight:700}
+.score{display:flex;align-items:center;gap:20px;background:#f6f8fb;border-radius:18px;padding:20px;margin:0 0 14px}
+.ring{flex:none;width:96px;height:96px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff}
+.ring b{font-size:32px;line-height:1;letter-spacing:-.02em}.ring small{font-size:12px;opacity:.85}
+.score .gl{display:block;font-size:12.5px;color:var(--mut);font-weight:600}
+.score strong{display:block;font-size:22px;margin:2px 0 4px;letter-spacing:-.01em}
+.score p{margin:0;font-size:14.5px;line-height:1.6;color:var(--mut)}
+.vs{text-align:center;margin:0 0 26px}
+.vs a{display:inline-block;border:2px solid var(--blue);color:var(--blue);font-weight:700;border-radius:999px;padding:11px 24px;text-decoration:none}
+.vs p{font-size:13px;color:var(--mut);margin:8px 0 0}
+.hist h2{font-size:19px;margin:0 0 6px}
+@media(max-width:560px){.score{gap:14px;padding:16px}.ring{width:80px;height:80px}.ring b{font-size:26px}.score strong{font-size:19px}}
+</style>
+</head>
+<body>
+
+<nav class="top" id="nav" aria-label="주요 메뉴">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="벤트릭스 홈으로"><img src="/assets/v-mark.svg" alt="" width="40" height="40">VENTRIX</a>
+    <ul>
+      <li><a href="/about/">회사소개</a></li>
+      <li><a href="/services/google-maps-seo/">지도 상위노출</a></li>
+      <li><a href="/services/google-seo/">SEO 대행</a></li>
+      <li><a href="/services/ai-seo/">AI 최적화</a></li>
+      <li><a href="/services/geo-consulting/">GEO 컨설팅</a></li><li><a href="/services/hospital-marketing/">병원 마케팅</a></li>
+      <li><a href="/#result">성과</a></li>
+      <li><a href="/guide/">가이드</a></li>
+    </ul>
+    <div class="nbtn">
+      <a class="pill p2" href="https://open.kakao.com/o/soXPYcFi" target="_blank" rel="noopener">카카오톡 상담</a>
+      <a class="pill p1" href="/#contact">무료 진단 받기</a>
+    </div>
+    <button class="burger" id="burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mnav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</nav>
+<div class="mnav" id="mnav">
+  <a href="/about/">회사소개</a><a href="/services/google-maps-seo/">구글지도 상위노출</a><a href="/services/google-seo/">구글 SEO 대행</a><a href="/services/ai-seo/">AI 검색 최적화</a><a href="/services/geo-consulting/">GEO 컨설팅</a><a href="/services/hospital-marketing/">병원 마케팅</a><a href="/#result">성과</a><a href="/guide/">가이드</a>
+  <a class="pill p2" href="https://open.kakao.com/o/soXPYcFi" target="_blank" rel="noopener">카카오톡 상담</a>
+  <a class="pill p1" href="/#contact">무료 진단 받기</a>
+</div>
+<main class="tool" id="content">
+  <h1 id="h">구글 지도 순위 진단 결과</h1>
+  <p class="lead" id="sub">신청하신 진단 결과를 불러오고 있습니다.</p>
+  <div class="wait" id="wait" hidden></div>
+  <div id="res" hidden>
+    <span class="tag" id="tagline"></span>
+    <div class="score" id="score"><div class="ring" id="ring"><b id="sc"></b><small>/100</small></div><div><span class="gl">지도 노출 등급 (25개 지점 순위를 100점으로 바꾼 값)</span><strong id="gname"></strong><p id="gdesc"></p></div></div>
+    <div class="kpi">
+      <div><b id="avg"></b><span>평균 순위(뜬 지점)</span></div>
+      <div><b id="top3"></b><span>3위 안 비율</span></div>
+      <div><b id="seen"></b><span>20위 안에 뜬 지점</span></div>
+    </div>
+    <div class="grid" id="g"></div>
+    <p class="cap">가운데가 매장 위치, 칸 사이는 약 500m입니다. 숫자는 그 자리에서 검색했을 때의 순위이고, 「밖」은 20위 밖입니다.</p>
+    <table class="rk">
+      <thead><tr><th id="rh">같은 검색어에서 앞선 매장</th><th>평균 순위(뜬 지점)</th></tr></thead>
+      <tbody id="tb"></tbody>
+    </table>
+    <div class="vs" id="vs" hidden><a id="vsa" href="#">1위 매장과 비교하기</a><p>앞선 매장도 같은 검색어로 재서 점수를 견줘 볼 수 있습니다.</p></div>
+    <div class="hist" id="hist" hidden>
+      <h2>날짜별 기록</h2>
+      <table class="rk"><thead><tr><th>측정일</th><th>점수</th><th>평균 순위(뜬 지점)</th></tr></thead><tbody id="hb"></tbody></table>
+      <p class="cap" id="hcap"></p>
+    </div>
+    <div class="cta">
+      <p>앞선 매장과 무엇이 다른지, 49개 지점 순위와 프로필 비교를 담은 진단 보고서를 무료로 보내 드립니다. 카카오톡에 이 결과 주소를 붙여 주시면 바로 이어서 봐 드립니다.</p>
+      <a href="https://open.kakao.com/o/soXPYcFi" target="_blank" rel="noopener">카카오톡으로 49개 지점 진단 보고서 받기</a>
+    </div>
+  </div>
+  <a class="back" href="/tools/google-maps-rank/">다른 검색어로 다시 재기</a>
+</main>
+<script>
+function $(i){return document.getElementById(i)}
+var DATA=/(^|\.)ventrix\.kr$/.test(location.hostname)?'https://ventrix-maps-rank.netlify.app':'../data';
+function cls(r){return r==null?'g0':r<=3?'g1':r<=7?'g2':r<=12?'g3':'g4'}
+function cell(t,cl){var e=document.createElement(cl||'td');e.textContent=t;return e}
+function wait(html){$('wait').innerHTML=html;$('wait').hidden=false}
+function pts(a){var t=0;a.forEach(function(r){t+=!r?0:r==1?100:r==2?90:r==3?80:r<=7?60:r<=12?35:r<=20?15:0});return Math.round(t/Math.max(1,a.length))}
+function grade(s){return s>=80?['최상위','#16a34a']:s>=60?['상위','#65a30d']:s>=40?['중간','#d97706']:s>=20?['하위','#ea580c']:['노출 부족','#dc2626']}
+var id=(new URLSearchParams(location.search).get('id')||'').toLowerCase();
+if(!/^[a-z0-9]{8}$/.test(id)){$('sub').textContent='결과 주소가 올바르지 않습니다.';wait('신청하신 뒤 받은 주소를 그대로 열어 주세요. 새로 재시려면 아래에서 다시 신청하실 수 있습니다.')}
+else fetch(DATA+'/r/'+id+'.json',{cache:'no-store'}).then(function(r){if(r.status===404)return null;if(!r.ok)throw 0;return r.json()}).then(function(d){
+  if(!d){$('sub').textContent='지금 재는 중입니다.';wait('<b>측정이 아직 끝나지 않았습니다.</b><br>보통 신청 뒤 2시간 안에 준비되고, 밤 10시 뒤 신청은 다음 날 오전에 열립니다. 이 주소를 저장해 두시고 조금 뒤 다시 열어 주세요.');return}
+  if(d.status==='retry'){$('sub').textContent='「'+d.biz+'」 측정이 이번에는 마무리되지 않았습니다.';wait('구글 지도 화면을 여러 번 읽지 못했습니다. 잠시 뒤 같은 상호와 검색어로 다시 신청해 주세요.');return}
+  if(d.status==='notfound'){$('sub').textContent='「'+d.biz+'」 매장을 구글 지도에서 찾지 못했습니다.';wait('구글 지도에 나오는 이름 그대로, 지점이 여러 곳이면 동네 이름과 함께 다시 신청해 주세요.');return}
+  $('h').textContent='「'+d.kw+'」 구글 지도 순위';
+  $('sub').textContent=d.name+' 주변 25개 지점에서 잰 결과입니다.';
+  $('tagline').textContent=d.date.replace(/-/g,'.')+' 측정';
+  $('avg').textContent=d.avg==null?'20위 밖':d.avg.toFixed(1)+'위';
+  $('top3').textContent=d.top3+'%';$('seen').textContent=d.seen+'/'+d.cells;
+  var g=$('g');d.ranks.forEach(function(x){var e=cell(x==null?'밖':x,'i');e.className=cls(x);g.appendChild(e)});
+  if(!d.rivals.length)$('rh').textContent='같은 검색어에서 앞선 매장 없음';var tb=$('tb');d.rivals.forEach(function(o){var tr=document.createElement('tr');tr.appendChild(cell(o.name));tr.appendChild(cell(o.avg.toFixed(1)+'위 ('+o.hits+'/'+d.cells+')'));tb.appendChild(tr)});
+  var tr=document.createElement('tr');tr.className='me';tr.appendChild(cell(d.name));tr.appendChild(cell((d.avg==null?'20위 밖':d.avg.toFixed(1)+'위')+' ('+d.seen+'/'+d.cells+')'));tb.appendChild(tr);
+  $('res').hidden=false;
+  var sc=d.score!=null?d.score:pts(d.ranks),G=grade(sc);
+  var n3=d.ranks.filter(function(r){return r&&r<=3}).length,n20=d.ranks.filter(function(r){return r&&r<=20}).length;
+  $('sc').textContent=sc;$('ring').style.background=G[1];$('gname').textContent=G[0];$('gdesc').textContent=d.cells+'개 지점 가운데 '+n3+'곳에서 3위 안, '+n20+'곳에서 20위 안에 뜹니다.';
+  if(d.rivals.length){var v=d.rivals[0];$('vsa').textContent='「'+v.name+'」 매장과 비교하기';$('vsa').href='/tools/google-maps-rank/?biz='+encodeURIComponent(v.name)+'&kw='+encodeURIComponent(d.kw)+'&vs='+id;$('vs').hidden=false}
+  var h=(d.history||[]).slice(-6);if(h.length>1){var hb=$('hb');h.forEach(function(x){var tr=document.createElement('tr');tr.appendChild(cell(x.date.replace(/-/g,'.')));tr.appendChild(cell(x.score+'점'));tr.appendChild(cell(x.avg==null?'20위 밖':x.avg.toFixed(1)+'위 ('+x.seen+'/'+d.cells+')'));hb.appendChild(tr)});var f=h[0],l=h[h.length-1],dd=l.score-f.score;var fd=f.date.replace(/-/g,'.')+' 측정';$('hcap').textContent=dd>0?fd+'보다 '+dd+'점 올랐습니다.':dd<0?fd+'보다 '+(-dd)+'점 내려갔습니다.':fd+'과 점수가 같습니다.';$('hist').hidden=false}
+}).catch(function(){$('sub').textContent='결과를 불러오지 못했습니다.';wait('잠시 뒤 이 주소를 다시 열어 주세요.')});
+</script>
+<footer>
+  <div class="wrap">
+    <div class="fg">
+      <div><a class="logo" href="/"><img src="/assets/v-mark.svg" alt="" width="40" height="40" loading="lazy">VENTRIX</a><p>구글 지도 · 검색 · AI 답변 상위노출 관리. 현재 검색 데이터를 분석해 찾아지는 브랜드로 전환합니다.</p></div>
+      <nav aria-label="서비스"><h4>서비스</h4><a href="/services/google-maps-seo/">구글지도 상위노출</a><a href="/services/google-business-profile/">구글 지도 등록 대행</a><a href="/services/google-seo/">구글 SEO 대행</a><a href="/services/ai-seo/">AI 검색 최적화</a><a href="/services/geo-consulting/">GEO 컨설팅</a><a href="/services/hospital-marketing/">병원 마케팅</a></nav>
+      <nav aria-label="가이드"><h4>가이드</h4><a href="/guide/">가이드 전체</a><a href="/guide/google-top-ranking/">구글 상위노출 방법</a><a href="/guide/google-maps-ranking/">구글맵 상위노출 방법</a><a href="/guide/google-seo/">구글 SEO 최적화 방법</a><a href="/guide/geo-aeo/">GEO · AEO 가이드</a><a href="/guide/google-reviews/">구글리뷰 쓰는 법</a><a href="/guide/google-business-profile/">구글 비즈니스 프로필 등록 방법</a><a href="/guide/seo-agency/">SEO 대행사 고르는 법</a><a href="/guide/geo-agency/">GEO 업체 고르는 법</a><a href="/guide/google-search-console/">구글 서치콘솔 사용법</a><a href="/guide/bing-webmaster-tools/">빙 웹마스터도구 사용법</a><a href="/guide/naver-search-advisor/">네이버 서치어드바이저 등록 방법</a><a href="/guide/aeo/">AEO 뜻과 최적화 방법</a></nav>
+      <nav aria-label="회사"><h4>회사</h4><a href="/about/">회사소개</a><a href="/#result">관리 성과</a><a href="/#contact">문의하기</a><a href='https://ventrix.kr/privacy'>개인정보처리방침</a></nav>
+    </div>
+    <div class="fnote"><b>상호</b> 벤트릭스 · <b>대표</b> 이규엽 · <b>사업자등록번호</b> 182-03-03289 · <b>주소</b> 대전광역시 서구 월평북로 85, 419-1호<br><b>전화</b> 0502-1932-1026 · <b>이메일</b> aaronlee@ventrix.kr<br>이 페이지의 성과 표현은 표시광고법의 실증 원칙에 따라 원본 자료를 보유하고 있습니다.<br>© 2026 VENTRIX. All rights reserved.</div>
+  </div>
+</footer>
+<script src="/assets/v23.js?v=20260924r" defer></script>
+<script src="/assets/track.js?v=20261013" defer></script>
+</body>
+</html>
