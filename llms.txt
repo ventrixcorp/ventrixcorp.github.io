@@ -30,6 +30,7 @@
 - [SEO 대행사 고르는 법](https://ventrix.kr/guide/seo-agency/): 계약 첫 장에 검색어별 지금 순위·목표 순위·판정일을 적는지, 구글 원본 화면 보고, 웹사이트 검색·구글 지도·AI 답변 범위, 구글 공식 업체 질문 목록, 견적서(세팅 1회·월 관리·언어 추가) 읽는 법, 상담 질문표
 - [GEO 업체 고르는 법](https://ventrix.kr/guide/geo-agency/): 구글 공식 가이드와 지점별 실측으로 정리한 계약 전 확인 기준 6가지와 상담 질문표
 - [구글 서치콘솔 사용법](https://ventrix.kr/guide/google-search-console/): 속성 추가·소유권 확인, 사이트맵과 URL 검사, 색인이 생성되지 않을 때 메시지별 대처, 실적 보고서 읽는 법, 2026년 생성형 AI 실적 보고서와 AI 제어 설정, Search Console API로 검색 분석·사이트맵·URL 검사 자동화와 할당량 초과 오류 해결
+- [구글 사이트 등록 방법](https://ventrix.kr/guide/google-site-registration/): 새 홈페이지를 구글 검색에 올리는 4단계(서치콘솔 속성 추가, 소유권 확인, 사이트맵 제출, URL 검사), 아임웹, 윅스, 카페24, 워드프레스, 티스토리, 식스샵의 인증 코드 넣는 곳과 사이트맵 주소, site: 확인법, 검색에 안 뜰 때 점검 5가지
 - [빙 웹마스터도구 사용법](https://ventrix.kr/guide/bing-webmaster-tools/): 서치콘솔 가져오기 등록과 소유권 확인, 사이트맵·URL 제출·IndexNow(네이버 포함 참여 엔진 공유), URL 검사와 사이트 탐색기, 검색 성과 보고서, 코파일럿 인용을 보여 주는 2026년 AI 성과 보고서
 - [구글 서치콘솔 API 사용법](https://ventrix.kr/guide/search-console-api/): Search Console API 사용 설정과 OAuth·서비스 계정 인증, searchAnalytics.query 요청 본문 칸(dimensions, type, dimensionFilterGroups, rowLimit, startRow, dataState), 응답 필드 읽는 법, 25,000행 넘는 데이터 이어 받기와 2~3일 데이터 지연, URL 검사 API 응답과 사이트맵 PUT 제출, 색인 생성 요청은 API로 불가, 403·429 오류 대처(실제 요청과 응답 예시)
 - [네이버 서치어드바이저 등록 방법](https://ventrix.kr/guide/naver-search-advisor/): 사이트 등록(https 주소 그대로), HTML 파일·HTML 태그 소유확인, 사이트맵은 경로가 아니라 전체 주소로 제출, 웹 페이지 수집 요청과 IndexNow, 수집 현황·노출 클릭·사이트 진단 리포트, 구글 서치콘솔·빙과의 차이(네이버는 계정마다 소유확인)
